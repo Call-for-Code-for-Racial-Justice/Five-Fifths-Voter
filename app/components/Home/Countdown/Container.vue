@@ -3,7 +3,7 @@ import { DateTime, Duration, Interval } from "luxon";
 
 const { locale } = useI18n();
 
-const election = ref("20261103T050000"); // Tuesday, November 3, 2026 7:00:00 AM GMT-05:00
+const election = ref("20261212T050000"); // Tuesday, December 12, 2026 7:00:00 AM GMT-05:00
 const days = ref(432);
 const hours = ref(0);
 const minutes = ref(0);
