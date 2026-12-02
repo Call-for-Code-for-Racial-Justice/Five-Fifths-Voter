@@ -1,0 +1,147 @@
+fiveFifthsId: "pat-moore"
+name: "Pat Moore"
+state: "LA"
+race_id: "la-house-05-2026"
+race: "Louisiana US House District 5 2026"
+party: "Democratic"
+primary: null
+office_sought: "Louisiana US House District 5 2026"
+district: "District 5"
+region: "North-central and northeast Louisiana to the Florida Parishes"
+incumbent: false
+debate_participant: true
+ballot_order: 1
+avatar_initials: "PM"
+avatar_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Pat_Moore.jpg/120px-Pat_Moore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+issues:
+  clarity: "Detailed on healthcare, energy, immigration and abortion; thin on taxes, guns, voting and criminal justice"
+  sources_count: 6
+  sources_list:
+    - "KTVE/KARD NBC 10, Pat Moore advances to runoff in Louisiana's 5th Congressional District: 1-1 sit-down interview (YouTube, Nov. 2026)"
+    - "WWNO/WRKF, Nov. 3 Election Guide: Meet the 5th Congressional District candidates, candidate questionnaire answers (Oct. 20, 2026)"
+    - "WWNO/Louisiana Illuminator, State Reps. Pat Moore, Gabe Firment advance to 5th District runoff (Nov. 3, 2026)"
+    - "Louisiana Illuminator via States Newsroom, For runoffs, Louisiana voters selected Democrats with conservative records on social issues (Nov. 9, 2026)"
+    - "Wikipedia, Pat Moore (Louisiana politician)"
+    - "Pat Moore for Congress campaign website (homepage, About and Priorities sections)"
+  last_updated: "2026-12-02"
+  callout: "Pat Moore is a Democratic state representative from Monroe who has served in the Louisiana House since 2019, after 12 years on the Ouachita Parish Police Jury and a career at State Farm. She led the Nov. 3 primary with 18% and faces Republican Gabe Firment in the Dec. 12 runoff. She calls herself an anti-abortion legislator, and the state Democratic Party withdrew its initial endorsement partly over that stance. Her platform focuses on protecting Medicaid, Medicare, Social Security and SNAP, keeping rural hospitals open, and local jobs. She also supports a ban on stock trading by members of Congress, federal AI rules, and opposes NDAs for elected officials."
+  links:
+    - label: "KTVE/KARD: Pat Moore advances to runoff (YouTube interview)"
+      url: "https://www.youtube.com/watch?v=YolFgwo8TX0"
+    - label: "WWNO: Nov. 3 Election Guide, 5th Congressional District candidates"
+      url: "https://www.wwno.org/2026-10-20/nov-3-election-guide-meet-the-5th-congressional-district-candidates"
+    - label: "WWNO: Moore, Firment advance to 5th District runoff"
+      url: "https://www.wwno.org/2026-11-03/state-reps-pat-moore-gabe-firment-advance-to-5th-district-runoff"
+    - label: "Louisiana Illuminator via States Newsroom: Democrats with conservative records on social issues"
+      url: "https://www.newsfromthestates.com/article/runoffs-louisiana-voters-selected-democrats-conservative-records-social-issues"
+    - label: "Wikipedia: Pat Moore (Louisiana politician)"
+      url: "https://en.wikipedia.org/wiki/Pat_Moore_(Louisiana_politician)"
+    - label: "Pat Moore for Congress: campaign website"
+      url: "https://patmooreforcongress.com/"
+
+sections:
+  - id: "economic-security"
+    title: "Economic security"
+    items:
+      - topic: "Cost of living"
+        note: "Campaign site: \"I will work to lower everyday costs, support fair wages, make childcare more affordable, and help create good jobs.\" In the KTVE interview she said people \"want their needs and cost of living change\" [00:01:29], and said SNAP and other programs that have been cut must be protected [00:01:58]. In the WWNO guide she lists \"feeding families: protecting SNAP\" as a top-three priority."
+        coverage: 2
+        position_tag: "Government programs"
+        position_type: "pos"
+        source: [0, 1, 5]
+      - topic: "Taxation"
+        note: "No position found in reviewed sources. Her only tax-related mention is attaching landowner protections to federal tax dollars for carbon capture projects (WWNO guide), which is not a position on tax levels or structure."
+        coverage: 0
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Small business & farming"
+        note: "Campaign site: \"We need to support small businesses, skilled trades, workforce training, agriculture and new industries that create good-paying jobs close to home.\" One of her top three priorities in the WWNO guide is passing a farm bill that works for Louisiana's family farms and supporting small businesses and the skilled trades."
+        coverage: 2
+        position_tag: "Increase government support"
+        position_type: "pos"
+        source: [1, 5]
+      - topic: "Workers & wages"
+        note: "The campaign site says she will \"support fair wages\" and lists skilled trades and workforce training. The WWNO guide mentions training workers for AI through universities and community colleges. She gave no specifics on minimum wage or labor law."
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null
+
+  - id: "civil-rights-justice"
+    title: "Civil rights & justice"
+    items:
+      - topic: "Criminal justice system"
+        note: "No campaign position on the criminal justice system was found. Wikipedia lists her on the House Administration of Criminal Justice Committee and says she introduced HB 76 (2025), which would have made intentionally transmitting an incurable STI a felony. The campaign site mentions only \"safe communities.\""
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Reproductive policy"
+        note: "WWNO guide: she says her duty is to protect life \"in the womb until birth\" and supports programs that help mothers, because \"caring for life means caring for the mother and child together.\" The Illuminator reports she calls herself \"an anti-abortion legislator.\" It also says she voted for the 2019 fetal heartbeat ban and spoke against a rape and incest exception amendment. WWNO says she calls Republicans \"only pro-birth\" because of SNAP and Medicaid cuts."
+        coverage: 3
+        position_tag: "Pro-life"
+        position_type: "pos"
+        source: [1, 2, 3]
+      - topic: "Voting & elections"
+        note: "No position found in reviewed sources. A search snippet of a blocked Illuminator article said she disagreed with the legislature's redistricting decision, but this could not be verified from the article."
+        coverage: 0
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Gun policy"
+        note: "No position found in reviewed sources."
+        coverage: 0
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "LGBTQ+ policy"
+        note: "Legislative voting record per the Louisiana Illuminator: she voted for the state ban on gender-affirming care for minors and for the 2023 restriction on school employees using transgender students' preferred pronouns. She supported a 2023 \"Don't Say Gay\" bill but voted against similar legislation in 2024. Wikipedia, citing the Illuminator, says she supported restrictions on transgender participation in school sports. No campaign statement on the topic was found."
+        coverage: 2
+        position_tag: "Limit or oppose expansions"
+        position_type: "pos"
+        source: [3, 4]
+
+  - id: "access-services"
+    title: "Access & services"
+    items:
+      - topic: "Healthcare"
+        note: "KTVE interview: \"We have a program, affordable care. It was not renewed\" [00:01:47]. She also said \"we got to make sure that we protect what we're about to lose,\" naming Social Security, Medicaid and Medicare [00:01:55]. WWNO guide: her top priority is protecting Medicaid, Medicare and Social Security, keeping rural hospitals open, and lowering the cost of medicine. She cites her law requiring Medicare supplement insurers to cover eligible seniors regardless of health. The Illuminator reports she supports reversing Medicaid cuts."
+        coverage: 3
+        position_tag: "Expand public coverage"
+        position_type: "pos"
+        source: [0, 1, 3, 5]
+      - topic: "Education"
+        note: "Campaign site: \"Our children deserve good schools. Teachers deserve our support.\" In the KTVE interview she listed education among the programs that have \"been cut\" and said \"we got to go back and look at that\" [00:02:03]. She did not state a specific position on funding or school choice."
+        coverage: 2
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Broadband & infrastructure"
+        note: "WWNO guide: she says FEMA needs \"reform, not retreat\" and calls for more spending up front on drainage and flood protection. She would also fight to keep federal coastal protection dollars flowing and extend flood protection to \"every parish.\" Campaign site: \"A ZIP code should not determine whether your road gets fixed.\""
+        coverage: 2
+        position_tag: "Increase public investment"
+        position_type: "pos"
+        source: [1, 5]
+
+  - id: "community-environment"
+    title: "Community & environment"
+    items:
+      - topic: "Environment & energy"
+        note: "WWNO guide: she supports responsible offshore oil and gas production with strong safety rules so a disaster like 2010 never happens again. She opposes private eminent domain for carbon storage and would back strong federal safety standards. She does not support a blanket data center moratorium but says \"no moratorium\" cannot mean \"no rules,\" and that large customers should pay the full cost of the power built for them."
+        coverage: 3
+        position_tag: "Balance both"
+        position_type: "pos"
+        source: [1]
+      - topic: "Immigration"
+        note: "WWNO guide: she supports a secure border and enforcing the law, including removing people who commit serious crimes and stopping fentanyl and human trafficking, within the Constitution and due process. She also says farmers and employers need a legal, workable way to hire, and Congress should fix that system in statute."
+        coverage: 3
+        position_tag: "Addresses both directions"
+        position_type: "mixed"
+        source: [1]
+      - topic: "Housing"
+        note: "WWNO guide: she cites $850,000 she secured in the state budget for first-time homebuyer grants in Monroe, and lists homeownership among her top three priorities. She gave no position on development barriers or zoning."
+        coverage: 2
+        position_tag: "Increase government programs"
+        position_type: "pos"
+        source: [1]

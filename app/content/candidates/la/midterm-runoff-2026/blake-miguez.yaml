@@ -1,0 +1,162 @@
+fiveFifthsId: "blake-miguez"
+name: "Blake Miguez"
+state: "LA"
+race_id: "la-house-06-2026"
+race: "Louisiana US House District 6 2026"
+party: "Republican"
+primary: null
+office_sought: "Louisiana US House District 6 2026"
+district: "District 6"
+region: "East Baton Rouge Parish and surrounding south Louisiana parishes"
+incumbent: false
+debate_participant: false
+ballot_order: 2
+avatar_initials: "BM"
+avatar_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Blake_Miguez_119th-120th_Congress_Veterans_Day_tribute2_%28cropped%29.jpg/120px-Blake_Miguez_119th-120th_Congress_Veterans_Day_tribute2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+issues:
+  clarity: "Specific on guns, elections, immigration, energy and abortion; general on taxes, crime, cost of living and infrastructure; little or nothing on wages, healthcare policy, education funding and housing"
+  sources_count: 11
+  sources_list:
+    - "1-1 Zoom TV news interview with state Sen. Blake Miguez on Louisiana insurance and tort reform (YouTube, early 2025, before the 2025 legislative session)"
+    - "Louisiana First News: Blake Miguez qualifies for Louisiana 5th District election, remarks and press Q&A (YouTube, Feb. 2026)"
+    - "WBRZ, 'We're not letting our foot off the gas': Blake Miguez speaks on District 6 House runoff, Zoom interview article (Nov. 4, 2026)"
+    - "WAFB, Grassroots push vs. conservative fight: Chauna Banks, Blake Miguez head to 6th Congressional District runoff (Nov. 4, 2026)"
+    - "Talk 107.3FM, Blake Miguez discusses congressional campaign and priorities in Louisiana's 6th District, radio interview write-up (Sept. 16, 2026)"
+    - "Talk 107.3FM, Blake Miguez outlines key priorities for Louisiana's 6th Congressional District, radio interview write-up (Nov. 17, 2026)"
+    - "WWNO/Louisiana Illuminator, Banks, Miguez to meet in 6th District runoff (Nov. 4, 2026)"
+    - "Blake Miguez for U.S. Congress campaign website: issues page"
+    - "Blake Miguez for U.S. Congress campaign website: Blake's Record page"
+    - "Blake Miguez for U.S. Congress campaign website: About page"
+    - "Blake Miguez for U.S. Congress campaign website: homepage"
+  last_updated: "2026-12-02"
+  callout: "Blake Miguez is a Republican state senator from New Iberia, an LSU graduate and attorney who runs a family oil and gas services business, and a competitive marksman. He served in the Louisiana House from 2015 to 2024, including as Republican majority leader, and has been in the state Senate since 2024. He launched a 2025 bid against U.S. Sen. Bill Cassidy, switched to the 5th Congressional District in February 2026 with President Trump's endorsement, then moved to the redrawn Baton Rouge-centered 6th District. He finished second to Democrat Chauna Banks in the Nov. 3 primary (about 19% each) and faces her in the Dec. 12 runoff. His platform stresses the border, the Second Amendment, election integrity, energy production, and lowering taxes and living costs. Outside the taxonomy, he backs congressional term limits, a ban on members of Congress trading individual stocks, longer statutes of limitations for political corruption, the Make America Healthy Again agenda (including his state ban on ultra-processed foods in school cafeterias), and tort reform to lower insurance rates."
+  links:
+    - label: "1-1 TV interview: Louisiana Senator Blake Miguez speaks on Louisiana insurance reform (YouTube)"
+      url: "https://www.youtube.com/watch?v=qOkQtgEGU2A"
+    - label: "Louisiana First News: Blake Miguez qualifies for Louisiana 5th District election (YouTube)"
+      url: "https://www.youtube.com/watch?v=FCsqOnedgTM"
+    - label: "WBRZ: Blake Miguez speaks on District 6 House runoff"
+      url: "https://www.wbrz.com/news/we-re-not-letting-our-foot-off-the-gas-blake-miguez-speaks-on-district-6-house-runoff/"
+    - label: "WAFB: Chauna Banks, Blake Miguez head to 6th Congressional District runoff"
+      url: "https://www.wafb.com/2026/11/04/grassroots-push-vs-conservative-fight-chauna-banks-blake-miguez-head-6th-congressional-district-runoff/"
+    - label: "Talk 107.3FM: Blake Miguez discusses congressional campaign and priorities (Sept. 2026)"
+      url: "https://talk1073.com/2026/09/16/blake-miguez-discusses-congressional-campaign-and-priorities-in-louisianas-6th-district/"
+    - label: "Talk 107.3FM: Blake Miguez outlines key priorities for the 6th District (Nov. 2026)"
+      url: "https://talk1073.com/2026/11/17/blake-miguez-outlines-key-priorities-for-louisianas-6th-congressional-district/"
+    - label: "WWNO: Banks, Miguez to meet in 6th District runoff"
+      url: "https://www.wwno.org/2026-11-04/banks-miguez-to-meet-in-6th-district-runoff"
+    - label: "Blake Miguez for U.S. Congress: Issues"
+      url: "https://blakemiguez.com/issues/"
+    - label: "Blake Miguez for U.S. Congress: Blake's Record"
+      url: "https://blakemiguez.com/record/"
+    - label: "Blake Miguez for U.S. Congress: About"
+      url: "https://blakemiguez.com/about/"
+    - label: "Blake Miguez for U.S. Congress (campaign website)"
+      url: "https://blakemiguez.com/"
+
+sections:
+  - id: "economic-security"
+    title: "Economic security"
+    items:
+      - topic: "Cost of living"
+        note: "The campaign issues page ('Making Life Affordable Again') pledges to 'lower everyday costs, including electricity and energy bills, housing, groceries, insurance, and healthcare,' tied to cutting taxes and red tape and expanding energy production. In the 2025 1-1 interview he blames Louisiana's high auto insurance rates on a 'litigious environment' and pushes tort reform such as a 'loser pays' bill he co-authored and changes to comparative fault: 'We just have too many lawsuits. And that leads to a larger payout amounts overall, which leads to higher insurance premiums' [00:02:14]-[00:02:20]. Talk 107.3 (Sept. 2026) reports he hears voter concern about grocery and fuel prices."
+        coverage: 2
+        position_tag: "Market-driven solutions"
+        position_type: "pos"
+        source: [0, 7]
+      - topic: "Taxation"
+        note: "The campaign issues page says he will 'cut the taxes and federal red tape that drive employers out.' Talk 107.3 (Sept. 2026) reports he would oppose tax increases and seek more accountability for federal spending. The Record page says he stood up to leaders in both parties who tried to raise taxes. No specific federal tax proposal found."
+        coverage: 2
+        position_tag: "Reduce taxes"
+        position_type: "pos"
+        source: [4, 7, 8]
+      - topic: "Small business & farming"
+        note: "The campaign issues page ('Growing Louisiana Jobs') promises to cut 'the taxes and federal red tape that drive employers out' and lists agriculture among the industries he will fight for. The About page cites a 100% NFIB (small business group) voting record and his background running a family business. No specific farm policy found."
+        coverage: 2
+        position_tag: "Reduce regulation"
+        position_type: "pos"
+        source: [7, 9]
+      - topic: "Workers & wages"
+        note: "The campaign issues page says he will 'back the trades and technical training that put people to work without six figures of debt.' No position on the minimum wage, worker protections or labor regulation found in reviewed sources."
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null
+
+  - id: "civil-rights-justice"
+    title: "Civil rights & justice"
+    items:
+      - topic: "Criminal justice system"
+        note: "The campaign issues page ('Backing Law Enforcement') says he will 'fund the police, prosecute violent criminals, and stop treating repeat offenders like first-timers,' and will back sheriffs and deputies 'with the resources and the legal backing' they need."
+        coverage: 2
+        position_tag: "Increase enforcement"
+        position_type: "pos"
+        source: [7]
+      - topic: "Reproductive policy"
+        note: "The campaign issues page ('Defending Life') states 'Blake is pro-life' and says he will vote against taxpayer funding for abortion and protect the conscience rights of doctors and nurses. The About page cites a 100% lifetime voting record from Louisiana Right to Life."
+        coverage: 3
+        position_tag: "Pro-life"
+        position_type: "pos"
+        source: [7, 9]
+      - topic: "Voting & elections"
+        note: "The campaign issues page ('Election Integrity') calls for 'Voter ID, proof of citizenship, and no foreign money running our elections' and says Congress should pass the SAVE America Act. In his qualifying remarks he says, 'I worked hard to secure our elections by banning Zuckerbucks,' meaning private funding of election offices [00:01:43]-[00:01:48]. The Record page says he passed the law banning Big Tech private funding in Louisiana elections."
+        coverage: 3
+        position_tag: "Strengthen voter verification"
+        position_type: "pos"
+        source: [1, 7, 8]
+      - topic: "Gun policy"
+        note: "The campaign issues page ('Defending the Second Amendment') opposes a national gun registry, red-flag confiscation and an 'assault weapon' ban, and says he would end the NFA (the National Firearms Act) and pass national concealed carry reciprocity. In his qualifying remarks he says, 'I passed constitutional carry, giving Louisiana stronger Second Amendment rights' [00:01:33]-[00:01:36]. WAFB reports Second Amendment rights are a core theme of his runoff campaign."
+        coverage: 3
+        position_tag: "Expand gun rights"
+        position_type: "pos"
+        source: [1, 3, 7]
+      - topic: "LGBTQ+ policy"
+        note: "The campaign issues page ('Protecting Girls and Women') says he helped lead the effort to 'keep men out of girls' bathrooms and out of women's sports' in Louisiana and will 'carry the same fight to Washington.' In his qualifying remarks he says, 'I led the fight to make sure that men stay out of women's sports and girls bathrooms' [00:01:38]-[00:01:41]."
+        coverage: 2
+        position_tag: "Limit or oppose expansions"
+        position_type: "pos"
+        source: [1, 7]
+
+  - id: "access-services"
+    title: "Access & services"
+    items:
+      - topic: "Healthcare"
+        note: "The campaign issues page lists healthcare among the costs he wants to lower, but gives no mechanism. His 'MAHA' (Make America Healthy Again) section focuses on fighting 'the big food industry' and says parents, not federal agencies, should be in charge of their children's health. No position on health coverage, Medicaid or insurance markets found in reviewed sources."
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Education"
+        note: "The campaign issues page says 'parents should be in charge of their children's health and their children's education, not a federal agency,' and the Record page cites his law banning ultra-processed foods in school cafeterias. No position on school funding or school choice found in reviewed sources."
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Broadband & infrastructure"
+        note: "Talk 107.3 (Nov. 2026) reports he says Baton Rouge needs a new Mississippi River bridge and the Highway 415 connector, and that he plans to work closely with the Army Corps of Engineers on flooding and drainage. The station paraphrases him and gives no detail on how projects would be funded or delivered. No broadband position found. No clear position on the taxonomy's funding approach found."
+        coverage: 2
+        position_tag: null
+        position_type: "none"
+        source: null
+
+  - id: "community-environment"
+    title: "Community & environment"
+    items:
+      - topic: "Environment & energy"
+        note: "The campaign issues page ('Defending Louisiana Energy') says he will 'get LNG export permits approved, stop the slow-walking of Gulf leasing, and push real permitting reform,' and 'end the government handouts that keep certain energy sources afloat.' Talk 107.3 (Nov. 2026) reports he urged supporters to protect Louisiana energy jobs. No environmental regulation position found."
+        coverage: 3
+        position_tag: "Prioritize energy production"
+        position_type: "pos"
+        source: [5, 7]
+      - topic: "Immigration"
+        note: "The campaign issues page ('Securing the Border') says he will 'finish the wall, fund the agents, end catch-and-release, mandate E-Verify,' and treat cartels as foreign terrorist organizations. In his qualifying remarks he says, 'I banned sanctuary cities in Louisiana' [00:01:29]-[00:01:31]. The Record page says he wrote the state law requiring New Orleans to follow immigration law. WAFB reports border security is a core theme of his runoff campaign."
+        coverage: 3
+        position_tag: "Stricter enforcement"
+        position_type: "pos"
+        source: [1, 3, 7, 8]
+      - topic: "Housing"
+        note: "The campaign issues page lists housing and insurance among the costs he wants to lower, with no specific housing policy. In the 2025 interview he says insurance is 'a huge crisis in this state' and backs tort reform to lower auto and homeowners premiums [00:03:09]-[00:03:11], but he does not address housing supply, development or housing programs. No housing position found in reviewed sources."
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null

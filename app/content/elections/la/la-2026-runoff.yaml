@@ -1,0 +1,82 @@
+ocdId: "ocd-division/country:us/state:la"
+date: "2026-12-12"
+description: "Louisiana US House 2026 runoff election"
+type: "general"
+website: "https://www.sos.la.gov/ElectionsAndVoting"
+guidancePhase: "final"
+fiveFifthsId: "la-2026-runoff"
+region_code: "LA"
+voting:
+  inPersonVotingAvailable: true
+  mailBallotsSentAutomatically: false
+  ballotpediaUrl: https://ballotpedia.org/Louisiana_elections,_2026
+  early:
+    url: "https://www.sos.la.gov/ElectionsAndVoting/Vote/VoteEarly"
+    startDate: "2026-11-28"
+    endDate: "2026-12-05"
+    varies: false
+    notes: >
+      Early voting for the December 12 election runs Saturday, November 28 through
+      Saturday, December 5, 2026, excluding Sunday, November 29, from 8:30 a.m. to
+      6:00 p.m. No excuse is required, and any registered voter may vote early.
+      Early voting is held at your parish registrar of voters office and other
+      designated parish locations. Find your early voting location through the
+      Louisiana Voter Portal, the GeauxVote mobile app, or your parish registrar of
+      voters.
+  byMail:
+    explainerUrl: "https://www.sos.la.gov/ElectionsAndVoting/Vote/VoteAbsentee"
+    notes: >
+      Louisiana requires an eligible reason to vote by mail, unless you are a
+      military or overseas voter. Qualifying voters include, among others, those who
+      are 65 or older, voters with disabilities, and military and overseas citizens;
+      the absentee ballot application lists all qualifying reasons. Louisiana does
+      not mail ballots automatically to all voters, and you must apply separately for
+      each election unless you are enrolled in a state automatic absentee program for
+      which you qualify. Requests can be made online through the Louisiana Voter
+      Portal or in writing through your parish registrar of voters office. Completed
+      ballots are returned by mail or by hand delivery to the registrar of voters. If
+      someone other than the voter delivers the ballot, a signed statement certifying
+      their relationship to the voter is required. Voters can track their application
+      and ballot through the Secretary of State's Absentee Ballot Search tool.
+    deadline:
+      postmarkedOrReceived: "received"
+      date: "2026-12-11"
+      receivedBy: "2026-12-11"
+      description: >
+        Voted absentee ballots must be received by your parish registrar of voters
+        by 4:30 p.m. on Friday, December 11, 2026, the day before Election Day.
+        Louisiana does not count ballots based on postmark. Military and overseas
+        voters have separate deadlines; contact your registrar of voters or the
+        Secretary of State for the deadline that applies to you.
+      ballotRequest:
+        postmarkedOrReceived: "received"
+        date: "2026-12-08"
+        description: >
+          Requests for an absentee ballot must be received by your parish registrar
+          of voters by 4:30 p.m. on Tuesday, December 8, 2026, four days before
+          Election Day, for anyone other than military and overseas voters. Because
+          the return deadline is the day before Election Day, voters who request a
+          ballot close to the deadline should plan to return it in person.
+  inPerson:
+    idRequiredAllVoters: false
+    idInstructions: >
+      Louisiana voters are asked to show photo identification at the polls and at
+      early voting sites. Accepted forms include a Louisiana driver's license, a
+      Louisiana special ID card, a U.S. military ID card that contains the voter's
+      name and picture or signature, or another generally recognized picture ID card
+      that contains the voter's name and signature. Voters without photo ID may
+      instead sign a Voter Identification Affidavit, but are subject to challenge as
+      provided by law. Louisiana does not offer same-day voter registration, and the
+      registration deadlines for this election have passed: November 12, 2026 to
+      register in person, by mail, or at an OMV office, and November 21, 2026 to
+      register through the GeauxVote online registration system. Voters can confirm
+      their registration, polling place, and sample ballot through the Louisiana
+      Voter Portal at https://www.geauxvote.com.
+    electionDay:
+      opening: "7:00 AM."
+      closing: "8:00 PM. If you are in line by 8:00 PM, you are allowed to cast your ballot."
+races:
+  - name: "US House District 5 2026"
+    id: "la-house-05-2026"
+  - name: "US House District 6 2026"
+    id: "la-house-06-2026"

@@ -1,10 +1,12 @@
 <script setup lang="ts">
 
-defineProps<{
+withDefaults(defineProps<{
   initials: string
   name: string
-  wikimedia: string
-}>();
+  wikimedia?: string | null
+}>(), {
+  wikimedia: null,
+});
 
 const hasError = ref(false);
 </script>

@@ -1,0 +1,147 @@
+fiveFifthsId: "gabe-firment"
+name: "Gabe Firment"
+state: "LA"
+race_id: "la-house-05-2026"
+race: "Louisiana US House District 5 2026"
+party: "Republican"
+primary: null
+office_sought: "Louisiana US House District 5 2026"
+district: "District 5"
+region: "North-central and northeast Louisiana to the Florida Parishes"
+incumbent: false
+debate_participant: true
+ballot_order: 2
+avatar_initials: "GF"
+avatar_url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Gabe_Firment_120th_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+issues:
+  clarity: "Detailed on energy, immigration, abortion and insurance costs; thin on education, voting and housing"
+  sources_count: 6
+  sources_list:
+    - "Louisiana First News, This Week in Louisiana Politics: 1-1 TV interview with Gabe Firment (YouTube, fall 2026)"
+    - "KNOE, Candidates in 5th Congressional District race discuss AI and data centers at forum (Sept. 29, 2026)"
+    - "WWNO/WRKF, Nov. 3 Election Guide: Meet the 5th Congressional District candidates, written candidate questionnaire (Oct. 20, 2026)"
+    - "WWNO/Louisiana Illuminator, State Reps. Pat Moore, Gabe Firment advance to 5th District runoff (Nov. 3, 2026)"
+    - "Talk 107.3, State Rep. Gabe Firment Launches Campaign for Louisiana's 5th Congressional District (July 2026)"
+    - "Firment for Congress campaign website, homepage and priorities"
+  last_updated: "2026-12-02"
+  callout: "Gabe Firment is a Republican state representative from Pollock (Grant Parish) who has served in the Louisiana House since 2020 and chairs the House Insurance Committee. He calls himself the most conservative candidate and runs on his record: property and auto insurance reforms, and authoring the 2023 Stop Harming Our Kids Act (HB 648), passed over a governor's veto. His platform stresses affordability, border security, energy production, and the rural, farm and timber economy. Outside the taxonomy, he supports banning members of Congress from trading individual stocks, opposes broad new federal AI regulation, wants data centers to pay their own infrastructure and energy costs, and backs FEMA reform."
+  links:
+    - label: "This Week in Louisiana Politics: Gabe Firment (YouTube interview)"
+      url: "https://www.youtube.com/watch?v=DXpgDmNbNyE"
+    - label: "KNOE: Candidates discuss AI and data centers at 5th District forum"
+      url: "https://www.knoe.com/2026/09/30/candidates-5th-congressional-district-race-discuss-ai-data-centers-forum/"
+    - label: "WWNO: Nov. 3 Election Guide, 5th Congressional District candidates"
+      url: "https://www.wwno.org/2026-10-20/nov-3-election-guide-meet-the-5th-congressional-district-candidates"
+    - label: "WWNO: Moore, Firment advance to 5th District runoff"
+      url: "https://www.wwno.org/2026-11-03/state-reps-pat-moore-gabe-firment-advance-to-5th-district-runoff"
+    - label: "Talk 107.3: Firment launches campaign for 5th District"
+      url: "https://talk1073.com/2026/07/08/state-rep-gabe-firment-launches-campaign-for-louisianas-5th-congressional-district/"
+    - label: "Firment for Congress (campaign website)"
+      url: "https://firmentforcongress.com/"
+
+sections:
+  - id: "economic-security"
+    title: "Economic security"
+    items:
+      - topic: "Cost of living"
+        note: "In the interview he calls affordability the biggest issue and says he is 'the only candidate in this race who has actually lowered cost', citing property and auto insurance reform packages that brought in new carriers and lowered auto rates [00:00:45]-[00:01:33]. In the WWNO questionnaire his top priority is affordability through controlling federal spending, cutting waste and regulation, and expanding energy production to lower housing, insurance, healthcare, grocery and utility costs."
+        coverage: 3
+        position_tag: "Market-driven solutions"
+        position_type: "pos"
+        source: [0, 2]
+      - topic: "Taxation"
+        note: "The campaign site bio says he 'fights for lower taxes,' and Talk 107.3 reports that his platform includes limited government, fiscal responsibility and lower taxes. No specific tax proposal was found."
+        coverage: 2
+        position_tag: "Reduce taxes"
+        position_type: "pos"
+        source: [4, 5]
+      - topic: "Small business & farming"
+        note: "The campaign site pledges to 'Protect Farmers & Rural Communities' and 'Stand up for the Timber Industry.' In the interview he names finding new markets for timber and row crops as a voter concern [00:04:39]. The WWNO questionnaire lists strengthening the rural farm, timber and manufacturing economy as a priority. No specific mechanism (subsidies or deregulation for farms or small businesses) was stated."
+        coverage: 2
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Workers & wages"
+        note: "Only passing references: the campaign site says expanding energy will 'create good-paying jobs,' and the WWNO questionnaire supports stronger guest-worker programs for agriculture, forestry, construction and hospitality. No position on wages or labor protections found in reviewed sources."
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null
+
+  - id: "civil-rights-justice"
+    title: "Civil rights & justice"
+    items:
+      - topic: "Criminal justice system"
+        note: "The campaign site bio mentions 'public safety.' In the WWNO questionnaire he lists restoring respect for the rule of law, fighting drug and human trafficking, and removing dangerous criminal illegal immigrants. In the interview he notes that rural law enforcement faces different challenges [00:03:55]. No position on sentencing, incarceration or policing policy found in reviewed sources."
+        coverage: 2
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Reproductive policy"
+        note: "In the WWNO questionnaire he calls himself 'unapologetically pro-life,' says human life begins at conception, and supports laws protecting unborn children, along with maternal healthcare, adoption and help for women in difficult pregnancies. The campaign site says 'Pro-Life.' No exceptions were mentioned in reviewed sources."
+        coverage: 3
+        position_tag: "Pro-life"
+        position_type: "pos"
+        source: [2, 5]
+      - topic: "Voting & elections"
+        note: "No position found in reviewed sources."
+        coverage: 0
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Gun policy"
+        note: "The campaign site pledges to 'Defend the Second Amendment' and says he 'will do whatever it takes to ensure that you keep your guns,' and calls him 'Pro-Gun.' No specific legislation was named, and the sources do not say whether he would keep current laws or loosen them, so no tag is applied."
+        coverage: 2
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "LGBTQ+ policy"
+        note: "He authored HB 648 (2023), the Stop Harming Our Kids Act, which bans gender-transition medical procedures for minors and was passed over Gov. John Bel Edwards' veto. He cites it in the interview as 'really historic legislation' [00:01:35]-[00:01:58], and as the legislation he is proudest of in the WWNO questionnaire. WWNO's runoff report confirms the bill and the veto override."
+        coverage: 3
+        position_tag: "Limit or oppose expansions"
+        position_type: "pos"
+        source: [0, 2, 3]
+
+  - id: "access-services"
+    title: "Access & services"
+    items:
+      - topic: "Healthcare"
+        note: "The campaign site pledges to 'Protect Social Security & Medicare.' The WWNO questionnaire mentions lowering healthcare costs, rural healthcare and maternal healthcare. In the interview he names rural health care as a district issue without describing a policy. No position on public versus private coverage or Medicaid found in reviewed sources."
+        coverage: 2
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Education"
+        note: "In the interview he mentions only that his wife is a public elementary school principal and that he understands what teachers face [00:03:14]-[00:03:55]. No position on school funding or school choice found in reviewed sources."
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Broadband & infrastructure"
+        note: "The WWNO questionnaire lists infrastructure among his rural priorities. He supports continued federal participation in coastal restoration and hurricane protection, funded by sound science and accountability, plus more pipelines and refining capacity and faster permitting, and says data centers should pay their share of infrastructure costs. No position on broadband, or on public versus private funding for infrastructure in general, found in reviewed sources."
+        coverage: 2
+        position_tag: null
+        position_type: "none"
+        source: null
+
+  - id: "community-environment"
+    title: "Community & environment"
+    items:
+      - topic: "Environment & energy"
+        note: "In the WWNO questionnaire he strongly supports expanding offshore oil and gas development, more refining and pipelines, faster permitting and regulatory reform, as part of an 'all-of-the-above' strategy with nuclear and biomass. The campaign site pledges to 'Restore Louisiana's Energy Dominance' and 'unleash American energy production.' At the Sept. 29 forum he said it is 'absolutely imperative that we take care of our water and our natural resources' and called for some data center oversight (KNOE)."
+        coverage: 3
+        position_tag: "Prioritize energy production"
+        position_type: "pos"
+        source: [1, 2, 5]
+      - topic: "Immigration"
+        note: "Enforcement: in the WWNO questionnaire he says the first duty is to secure the border, with more personnel and technology and removal of dangerous criminal illegal immigrants. The campaign site says 'Secure the Border.' Legal pathways: he also supports stronger legal guest-worker programs for agriculture, forestry, construction and hospitality, and says legal immigration should be easier while illegal entry is harder."
+        coverage: 3
+        position_tag: "Addresses both directions"
+        position_type: "mixed"
+        source: [2, 5]
+      - topic: "Housing"
+        note: "The WWNO questionnaire lists lower housing costs as part of his affordability priority, without a specific housing policy. No other housing position found in reviewed sources."
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null

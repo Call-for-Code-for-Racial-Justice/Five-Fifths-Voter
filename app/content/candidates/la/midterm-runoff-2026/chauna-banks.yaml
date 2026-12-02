@@ -1,0 +1,150 @@
+fiveFifthsId: "chauna-banks"
+name: "Chauna Banks"
+state: "LA"
+race_id: "la-house-06-2026"
+race: "Louisiana US House District 6 2026"
+party: "Democratic"
+primary: null
+office_sought: "Louisiana US House District 6 2026"
+district: "District 6"
+region: "East Baton Rouge Parish and surrounding south Louisiana parishes"
+incumbent: false
+debate_participant: false
+ballot_order: 1
+avatar_initials: "CB"
+avatar_url: https://img1.wsimg.com/isteam/ip/23876054-c918-4540-9f86-7b84c38da7ed/IMG_9745.JPG/:/rs=w:128
+issues:
+  clarity: "Specific on immigration, abortion, energy and healthcare; general on cost of living, education and infrastructure; little or nothing on taxes, voting and LGBTQ+ policy"
+  sources_count: 7
+  sources_list:
+    - "The Bayou Progressive: 1-1 video interview with Chauna Banks (YouTube, Oct. 2026)"
+    - "WAFB, Democrat Chauna Banks would focus on youth career development in Congress, interview-based article (Nov. 25, 2026)"
+    - "WWNO/WRKF, Nov. 3 Election Guide: Meet the 6th Congressional District candidates, written candidate questionnaire (Oct. 20, 2026)"
+    - "WBRZ, Chauna Banks wakes up to learn she's leading the race for 6th Congressional District seat (Nov. 4, 2026)"
+    - "WAFB, 'Ancestors are saying Hallelujah': Chauna Banks reacts to advancing to Congressional runoff, exclusive interview (Nov. 4, 2026)"
+    - "iVoterGuide candidate profile and questionnaire responses (2026)"
+    - "Chauna Banks for Congress campaign website, homepage priorities"
+  last_updated: "2026-12-02"
+  callout: "Chauna Banks is a Democrat from Baton Rouge who served three terms (2013-2024) on the East Baton Rouge Metro Council for District 2 and spent about two decades working in education. She finished first in the Nov. 3, 2026 primary on a low-budget grassroots campaign without the state Democratic Party's endorsement, and faces Republican Blake Miguez in the Dec. 12 runoff. Her platform stresses economic opportunity and small business, education and workforce development, healthcare access, infrastructure, and affordability. Outside the taxonomy, she wants to end the war with Iran and reverse tariffs, strongly defends DEI and disadvantaged-business contracting programs, supports banning members of Congress from trading individual stocks, backs FEMA reform and coastal restoration, and calls for transparency on data centers and harm-focused AI regulation."
+  links:
+    - label: "The Bayou Progressive: Chauna Banks interview (YouTube)"
+      url: "https://www.youtube.com/watch?v=v9pqbqTVXsE"
+    - label: "WAFB: Democrat Chauna Banks would focus on youth career development in Congress"
+      url: "https://www.wafb.com/2026/11/25/democrat-chauna-banks-would-focus-youth-career-development-congress/"
+    - label: "WWNO: Nov. 3 Election Guide, 6th Congressional District candidates"
+      url: "https://www.wwno.org/2026-10-20/nov-3-election-guide-meet-the-6th-congressional-district-candidates"
+    - label: "WBRZ: Chauna Banks wakes up to learn she's leading the 6th District race"
+      url: "https://www.wbrz.com/news/chauna-banks-wakes-up-to-learn-she-s-leading-the-race-for-6th-congressional-district-seat/"
+    - label: "WAFB: Chauna Banks reacts to advancing to runoff (exclusive interview)"
+      url: "https://www.wafb.com/2026/11/04/ancestors-are-saying-hallelujah-chauna-banks-reacts-advancing-runoff-louisianas-6th-congressional-district-exclusive-wafb-interview/"
+    - label: "iVoterGuide: Chauna Banks"
+      url: "https://ivoterguide.com/candidate/76932/race/35039/election/1503"
+    - label: "Chauna Banks for Congress (campaign website)"
+      url: "https://chaunabanksforcongress.vote/"
+
+sections:
+  - id: "economic-security"
+    title: "Economic security"
+    items:
+      - topic: "Cost of living"
+        note: "WBRZ reports that her campaign centers on affordability for working Louisianians, quoting her: 'We are all taking home less, and we are able to keep less in our savings, and it has really been hurting Americans.' The campaign site's 'Stronger Families & Communities' priority pledges to help families manage the rising cost of living through better access to affordable housing and childcare and stronger services for seniors, veterans and working families. In the interview she says stopping tariffs on allied countries would 'help the economy' [00:01:38]-[00:02:01]."
+        coverage: 2
+        position_tag: "Government programs"
+        position_type: "pos"
+        source: [3, 6]
+      - topic: "Taxation"
+        note: "Her only reference is passing: in the interview she says no-party voters were 'disgusted' with Republican ideology on immigration and on the wealthy not paying taxes [00:43:45]-[00:44:03]. She left the iVoterGuide tax questions unanswered. No tax position found in reviewed sources."
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Small business & farming"
+        note: "In the WWNO questionnaire her top priority is economic opportunity, small business and community development, including access to capital, federal procurement and support for historically disadvantaged businesses. The campaign site calls for federal investment in small businesses and entrepreneurship. In the interview she defends programs that help women-owned businesses and set aside contracts for disadvantaged business enterprises (DBEs) [01:02:12]-[01:02:38]. No farm-specific position found."
+        coverage: 3
+        position_tag: "Increase government support"
+        position_type: "pos"
+        source: [0, 2, 6]
+      - topic: "Workers & wages"
+        note: "In the WWNO questionnaire she lists her Metro Council Ban the Box/Fair Chance hiring ordinance, later extended to City-Parish contractors, as legislation she is most proud of. She wants data-center community agreements with local hiring, and workforce training through apprenticeships and career and technical education. No minimum wage position found."
+        coverage: 2
+        position_tag: "Expand worker protections"
+        position_type: "pos"
+        source: [2]
+
+  - id: "civil-rights-justice"
+    title: "Civil rights & justice"
+    items:
+      - topic: "Criminal justice system"
+        note: "The campaign site's 'Safe Communities' priority supports law enforcement resources and training and funding for crime prevention, with emphasis on root causes such as limited jobs, weak youth programs, and barriers to education and employment. In the interview she says crime programs under former Mayor Broom 'were totally uh disregarded and here we are with high crime' [01:00:49]-[01:01:01]. WAFB reports she ties youth depression to gun violence and wants early career exposure for children."
+        coverage: 2
+        position_tag: "Invest in prevention"
+        position_type: "pos"
+        source: [0, 6]
+      - topic: "Reproductive policy"
+        note: "In the iVoterGuide questionnaire she says elective abortion 'should be allowed when the pregnant woman decides,' with the decision made with her physician, 'not dictated by politicians.' She agrees abortion providers such as Planned Parenthood should be eligible for government funding for essential medical services. In the WWNO questionnaire she says she values the sanctity of life personally, but 'I do not believe the government should criminalize women or physicians for legitimate medical decisions,' and she supports exceptions for life and health of the mother, rape, incest and nonviable pregnancies. She also says she believes life begins at conception."
+        coverage: 3
+        position_tag: "Pro-choice"
+        position_type: "pos"
+        source: [2, 5]
+      - topic: "Voting & elections"
+        note: "Her only reference is passing: in the interview she says Republicans have been able to 'steamroll' over civil rights, voter rights and redistricting [00:56:53]-[00:57:00]. She left the iVoterGuide photo ID question unanswered. No voting policy position found in reviewed sources."
+        coverage: 1
+        position_tag: null
+        position_type: "none"
+        source: null
+      - topic: "Gun policy"
+        note: "WAFB reports she wants stricter background checks and mental health evaluations before someone buys an assault rifle, while saying she respects the Second Amendment. She is quoted: 'Guns aren't going anywhere unfortunately because of our obsession and our easy access.'"
+        coverage: 2
+        position_tag: "Increase gun regulations"
+        position_type: "pos"
+        source: [1]
+      - topic: "LGBTQ+ policy"
+        note: "No position found in reviewed sources. She left the iVoterGuide gender-related questions unanswered."
+        coverage: 0
+        position_tag: null
+        position_type: "none"
+        source: null
+
+  - id: "access-services"
+    title: "Access & services"
+    items:
+      - topic: "Healthcare"
+        note: "WAFB reports she favors 'Medicare/Medicaid for all,' funded by cutting Iran war spending, and opposes Medicaid work requirements. The campaign site pledges to make healthcare more affordable and to strengthen hospitals and providers in underserved and rural areas, plus maternal and mental health care. In the WWNO questionnaire she says 'a person's ZIP code should not determine his or her access to quality healthcare.'"
+        coverage: 3
+        position_tag: "Expand public coverage"
+        position_type: "pos"
+        source: [1, 2, 6]
+      - topic: "Education"
+        note: "The campaign site pledges to strengthen federal support for public education, expand early childhood learning, support teachers, and expand career and technical education. In the WWNO questionnaire, education and workforce development is her second priority, with apprenticeships and skilled trades alongside college. WAFB reports she wants children to hear about careers, college and entrepreneurship from nursery school and kindergarten onward."
+        coverage: 2
+        position_tag: "Increase public school funding"
+        position_type: "pos"
+        source: [1, 2, 6]
+      - topic: "Broadband & infrastructure"
+        note: "The campaign site pledges to secure federal funding for roads, bridges, drainage, flood protection, public utilities and transportation. In the WWNO questionnaire her third priority lists 'roads, bridges, drainage, flood protection, broadband, water and sewer systems.' WAFB quotes her: 'We're in South Louisiana, and infrastructure is an issue.'"
+        coverage: 2
+        position_tag: "Increase public investment"
+        position_type: "pos"
+        source: [1, 2, 6]
+
+  - id: "community-environment"
+    title: "Community & environment"
+    items:
+      - topic: "Environment & energy"
+        note: "In the WWNO questionnaire she supports responsible offshore oil and gas production and says 'I do not support policies that attempt to abruptly dismantle an industry,' alongside worker-safety and environmental standards. She 'strongly' supports federal coastal restoration funding. She will not back carbon capture just because a project is labeled green, and wants projects judged on science, groundwater and pipeline safety; she is concerned about eminent domain for private carbon-capture projects. In the interview she describes fighting environmental injustice at the Metro Council, including relocating University Place residents from a wastewater plant and blocking a tire shredder [00:04:18]-[00:17:28]."
+        coverage: 3
+        position_tag: "Balance both"
+        position_type: "pos"
+        source: [0, 2]
+      - topic: "Immigration"
+        note: "Enforcement: in the WWNO questionnaire she supports securing the border, enforcing laws against trafficking, drug and violent crime, and more Border Patrol and immigration court resources. WAFB quotes her: 'secure the border, tighten it down, and work with the people that are within your country.' Legal pathways: the WWNO questionnaire supports 'a rigorous earned legal pathway' for long-term residents. WAFB reports she says an amnesty program is needed, says Trump 'went too far' with mass deportations, and quotes her: 'I would cut any ICE funding that is based on deporting people in the mechanism that is being done now.'"
+        coverage: 3
+        position_tag: "Addresses both directions"
+        position_type: "mixed"
+        source: [1, 2]
+      - topic: "Housing"
+        note: "The campaign site pledges to improve access to affordable housing. In the WWNO questionnaire she cites her 'In My Father's House' program for transferring adjudicated properties and lists housing among her top priorities. In the interview she describes negotiating with HUD to keep the housing vouchers tied to the demolished Elm Grove Garden apartments so the site could be rebuilt [00:08:35]-[00:09:07]."
+        coverage: 2
+        position_tag: "Increase government programs"
+        position_type: "pos"
+        source: [0, 2, 6]
