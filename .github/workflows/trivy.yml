@@ -12,6 +12,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment: production
     permissions:
       security-events: write
 
@@ -29,8 +30,8 @@ jobs:
 
       - name: Login to IBM Cloud
         env:
-          IBMCLOUD_API_KEY: ${{ secrets.BLUE_IBM_CLOUD_API_KEY }}
-          IBM_CLOUD_GROUP: ${{ secrets.BLUE_RESOURCE_GROUP }}
+          IBMCLOUD_API_KEY: ${{ secrets.IBMCLOUD_API_KEY }}
+          IBM_CLOUD_GROUP: ${{ vars.CE_RESOURCE_GROUP }}
           IBM_REGION: ${{ vars.IBM_REGION }}
           IBM_CR_REGION: ${{ vars.IBM_CR_REGION }}
         run: |
@@ -46,7 +47,7 @@ jobs:
       - name: Get deployed image
         id: image
         env:
-          CE_APP_NAME: ${{ vars.CE_PROD_APP }}
+          CE_APP_NAME: ${{ vars.CE_APP_NAME }}
         run: echo "IMAGE=$(ibmcloud ce app get --output json --name ${CE_APP_NAME} | jq -r '.spec.template.spec.containers[0].image[8:]')" >> "$GITHUB_OUTPUT"
 
       - name: Run Trivy vulnerability scanner

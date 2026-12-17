@@ -21,6 +21,7 @@ jobs:
   # Build & deploy
   build:
     runs-on: ubuntu-latest
+    environment: staging
 
     steps:
       - uses: actions/checkout@v6
@@ -45,8 +46,8 @@ jobs:
 
       - name: Login to IBM Cloud
         env:
-          IBMCLOUD_API_KEY: ${{ secrets.BLUE_IBM_CLOUD_API_KEY }}
-          IBM_CLOUD_GROUP: ${{ secrets.BLUE_RESOURCE_GROUP }}
+          IBMCLOUD_API_KEY: ${{ secrets.IBMCLOUD_API_KEY }}
+          IBM_CLOUD_GROUP: ${{ vars.CE_RESOURCE_GROUP }}
           IBM_REGION: ${{ vars.IBM_REGION }}
           IBM_CR_REGION: ${{ vars.IBM_CR_REGION }}
         run: |
