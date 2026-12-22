@@ -96,8 +96,9 @@ function scrollToId(id: string) {
 </script>
 
 <template>
+  <!-- --btn-rest-fg: daisyUI 5.8 ghost buttons default to base-content, which is invisible on this dark bar -->
   <nav
-      class="navbar fixed top-0 left-0 pb-0 z-20 w-full bg-(--mask-color5) text-neutral-content transition-all duration-300 ease-out items-start max-h-16 md:max-h-80"
+      class="navbar fixed top-0 left-0 pb-0 z-20 w-full bg-(--mask-color5) text-neutral-content [--btn-rest-fg:currentColor] transition-all duration-300 ease-out items-start max-h-16 md:max-h-80"
       :style="{ height: headerHeight + 'px' }"
   >
     <!-- LEFT: hamburger + Five Fifths Voter text -->
