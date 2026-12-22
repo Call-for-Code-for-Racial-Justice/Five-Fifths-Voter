@@ -40,6 +40,7 @@
     "@stylistic/eslint-plugin": "^5.10.0",
     "@types/luxon": "^3.7.1",
     "@types/node": "^22.15.23",
+    "@vitejs/devtools": "^0.9.2",
     "daisyui": "^5.5.14",
     "nuxt-eslint-globals": "^2.1.5",
     "sass": "^1.89.0"
