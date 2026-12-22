@@ -13,7 +13,6 @@ export default defineNuxtConfig({
     plugins: [tailwindcss()],
     optimizeDeps: {
       include: [
-        "@vue/devtools-core",
         "@vue/devtools-kit",
         "lucide-vue-next",
         "luxon",
@@ -21,26 +20,10 @@ export default defineNuxtConfig({
       ],
     },
   },
-  auth: {
-    // Override with AUTH_ORIGIN environment variable in production
-    // https://auth.sidebase.io/guide/application-side/configuration#originenvkey
-    baseURL: "http://localhost:4007/api/auth",
-    isEnabled: true,
-    provider: {
-      type: "authjs",
-      defaultProvider: process.env.AUTH_PROVIDER || "ibmid",
-    },
-    sessionRefresh: {
-      enablePeriodically: 1000 * 60 * 10, // 10 minutes
-      enableOnWindowFocus: true,
-    },
-    globalAppMiddleware: false, // enable to protect the entire app
-  },
 
   modules: [
     "@nuxtjs/i18n",
     "@pinia/nuxt",
-    "@sidebase/nuxt-auth",
     "@nuxt/eslint",
     "@nuxt/content",
     "@vueuse/nuxt",
@@ -50,7 +33,6 @@ export default defineNuxtConfig({
     ssrWidth: 390,
   },
   runtimeConfig: {
-    authSecret: process.env.NUXT_AUTH_SECRET,
     public: {
       civicDebug: process.env.NUXT_PUBLIC_CIVIC_DEBUG,
     },
