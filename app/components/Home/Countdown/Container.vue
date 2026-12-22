@@ -3,7 +3,7 @@ import { DateTime, Duration, Interval } from "luxon";
 
 const { locale } = useI18n();
 
-const election = ref("20261212T050000"); // Tuesday, December 12, 2026 7:00:00 AM GMT-05:00
+const election = ref("20281107T050000"); // Tuesday, November 7, 2028 7:00:00 AM GMT-05:00
 const days = ref(432);
 const hours = ref(0);
 const minutes = ref(0);
@@ -108,7 +108,7 @@ onBeforeUnmount(() => clearInterval(intervalID));
       h-20 lg:h-32 3xl:h-64 short:h-20 flex
       items-center justify-center overflow-hidden">
     <div class="text-error-content p-2 font-semibold text-lg xs:text-xs md:text-3xl lg:text-4xl short:text-base flex-1 max-w-lg">
-      {{ $t("countdownHeader", "Days until the 2026 US Midterm Election") }}
+      {{ $t("countdownHeader", "Days until the 2028 US Presidential Election") }}
     </div>
     <div class="grid auto-cols-max grid-flow-col gap-1 md:gap-5 text-center">
       <HomeCountdownNumber :value="days" :label="labelDays" :mobile-label="labelDys"/>
