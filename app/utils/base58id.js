@@ -5,7 +5,7 @@ const base58characters = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuv
  * @param length
  * @returns {string}
  */
-module.exports = (length) => {
+export default (length) => {
   let s = "";
   for (let i = 0; i < length; i++) {
     const c = Math.floor(Math.random() * 58);

@@ -1,6 +1,7 @@
 {
   "name": "five-fiths-voter-app",
   "private": true,
+  "type": "module",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
