@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ExternalLinkIcon } from "lucide-vue-next";
+import { ExternalLinkIcon } from "@lucide/vue";
 
 defineProps({
   href: { type: String, required: true },

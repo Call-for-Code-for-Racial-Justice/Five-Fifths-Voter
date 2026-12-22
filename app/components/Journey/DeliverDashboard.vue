@@ -9,25 +9,24 @@ import {
   MapPin,
   Eraser,
   Vote,
-} from "lucide-vue-next";
+} from "@lucide/vue";
 import JourneyFAQ from "~/components/Journey/JourneyFAQ.vue";
 import type { FAQ } from "~/types/faq";
 import type { ContentProcedure } from "~/types/procedure";
 
-const deliveredBallot = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_DELIVERED_BALLOT, false);
-const usaState = useLocalStorage(LOCAL_STORAGE_KEYS.USA_STATE, "");
+// The server cannot see localStorage, so while hydrating wait until mount to read it or the page will not match
+const storageOptions = { initOnMounted: useNuxtApp().isHydrating };
+const deliveredBallot = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_DELIVERED_BALLOT, false, storageOptions);
+const usaState = useLocalStorage(LOCAL_STORAGE_KEYS.USA_STATE, "", storageOptions);
 const { t } = useI18n();
 
 // uncomment this for local dev
 // clearNuxtData(`procedures-${usaState.value}`);
 const { data: content, status } = await useAsyncData<ContentProcedure>(
-  `procedures-${usaState.value}`,
+  () => `procedures-${usaState.value}`,
   () => {
     // console.log(`fetching procedures for ${usaState.value}`);
     return queryCollection("procedures").where("region_code", "=", usaState.value).first();
-  },
-  {
-    watch: [usaState],
   },
 );
 const requestBallotLink = computed(() => content.value?.mail_in?.request_link ?? "https://www.vote.org/absentee-ballot/");

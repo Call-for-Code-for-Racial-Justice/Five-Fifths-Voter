@@ -2,7 +2,7 @@
 import titleLogoUrl from "assets/images/five-fifths-voter.svg";
 import { computed, onMounted, ref, watch } from "vue";
 import { useDebounceFn, useMediaQuery, useScroll } from "@vueuse/core";
-import { Menu } from "lucide-vue-next";
+import { Menu } from "@lucide/vue";
 import { GitHubIcon, InstagramIcon } from "vue3-simple-icons";
 
 const isMounted = ref(false);
@@ -96,8 +96,9 @@ function scrollToId(id: string) {
 </script>
 
 <template>
+  <!-- --btn-rest-fg: daisyUI 5.8 ghost buttons default to base-content, which is invisible on this dark bar -->
   <nav
-      class="navbar fixed top-0 left-0 pb-0 z-20 w-full bg-(--mask-color5) text-neutral-content transition-all duration-300 ease-out items-start max-h-16 md:max-h-80"
+      class="navbar fixed top-0 left-0 pb-0 z-20 w-full bg-(--mask-color5) text-neutral-content [--btn-rest-fg:currentColor] transition-all duration-300 ease-out items-start max-h-16 md:max-h-80"
       :style="{ height: headerHeight + 'px' }"
   >
     <!-- LEFT: hamburger + Five Fifths Voter text -->
@@ -115,7 +116,7 @@ function scrollToId(id: string) {
         </ul>
         <ul
             v-else tabindex="-1"
-            class="dropdown-content menu text-base-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
+            class="dropdown-content menu [--menu-active-bg:var(--color-secondary)] [--menu-active-fg:var(--color-secondary-content)] text-base-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
           <li>
             <NuxtLink
                 id="side-nav-journey"

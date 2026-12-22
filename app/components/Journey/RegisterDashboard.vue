@@ -1,22 +1,21 @@
 <script setup lang="ts">
-import { AlertCircle, CalendarCheck, Edit, FileText, Mail, RefreshCcw, Scale, Search } from "lucide-vue-next";
+import { AlertCircle, CalendarCheck, Edit, FileText, Mail, RefreshCcw, Scale, Search } from "@lucide/vue";
 import IconYMCA from "~/components/Icon/YMCA.vue";
 import type { FAQ } from "~/types/faq";
 
-const isRegistered = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_REGISTERED, false);
-const usaState = useLocalStorage(LOCAL_STORAGE_KEYS.USA_STATE, "");
+// The server cannot see localStorage, so while hydrating wait until mount to read it or the page will not match
+const storageOptions = { initOnMounted: useNuxtApp().isHydrating };
+const isRegistered = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_REGISTERED, false, storageOptions);
+const usaState = useLocalStorage(LOCAL_STORAGE_KEYS.USA_STATE, "", storageOptions);
 const { t } = useI18n();
 
 // uncomment this for local dev
 // clearNuxtData(`procedures-${usaState.value}`);
 const { data: content, status } = await useAsyncData<ContentProcedure>(
-  `procedures-${usaState.value}`,
+  () => `procedures-${usaState.value}`,
   () => {
     // console.log(`fetching procedures for ${usaState.value}`);
     return queryCollection("procedures").where("region_code", "=", usaState.value).first();
-  },
-  {
-    watch: [usaState],
   },
 );
 const checkRegLink = computed(() => {

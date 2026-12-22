@@ -23,30 +23,7 @@
       enable-background="new 0 0 612 792"
       xml:space="preserve"
       inkscape:version="0.48.4 r9939"
-      sodipodi:docname="The_Y_2010.svg"><metadata
-   id="metadata38"><rdf:RDF><cc:Work
-       rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
-      rdf:resource="http://purl.org/dc/dcmitype/StillImage"/></cc:Work></rdf:RDF></metadata>
-    <sodipodi:namedview
-        id="namedview36"
-        pagecolor="#ffffff"
-        bordercolor="#666666"
-        borderopacity="1"
-        objecttolerance="10"
-        gridtolerance="10"
-        guidetolerance="10"
-        inkscape:pageopacity="0"
-        inkscape:pageshadow="2"
-        inkscape:window-width="1360"
-        inkscape:window-height="706"
-        showgrid="false"
-        inkscape:zoom="0.51071429"
-        inkscape:cx="280"
-        inkscape:cy="214"
-        inkscape:window-x="-8"
-        inkscape:window-y="-8"
-        inkscape:window-maximized="1"
-        inkscape:current-layer="Layer_1"/>
+      sodipodi:docname="The_Y_2010.svg">
     <defs
         id="defs71">
       <radialGradient

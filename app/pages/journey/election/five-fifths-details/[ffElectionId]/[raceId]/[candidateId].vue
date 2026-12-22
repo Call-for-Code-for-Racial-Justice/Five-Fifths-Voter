@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { AlertCircle } from "lucide-vue-next";
+import { AlertCircle } from "@lucide/vue";
 
 const route = useRoute();
 const ffElectionId = computed(() => route.params.ffElectionId as string);

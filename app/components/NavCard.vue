@@ -1,5 +1,5 @@
 <script setup>
-import { CheckCircle } from "lucide-vue-next";
+import { CheckCircle } from "@lucide/vue";
 
 defineProps({
   title: { type: String, required: true },

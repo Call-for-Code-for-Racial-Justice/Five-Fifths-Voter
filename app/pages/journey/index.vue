@@ -5,11 +5,13 @@ import navMailUrl from "~/assets/images/journey/absentee.jpg";
 import navInformedUrl from "~/assets/images/journey/get-informed.jpg";
 import navVoteUrl from "~/assets/images/journey/vote-in-person.jpg";
 
-const deliveredBallot = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_DELIVERED_BALLOT, false);
-const isInformed = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_INFORMED, false);
-const requestedBallot = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_REQUESTED_BALLOT, false);
-const isRegistered = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_REGISTERED, false);
-const iVoted = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_VOTED, false);
+// The server cannot see localStorage, so while hydrating wait until mount to read it or the page will not match
+const storageOptions = { initOnMounted: useNuxtApp().isHydrating };
+const deliveredBallot = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_DELIVERED_BALLOT, false, storageOptions);
+const isInformed = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_INFORMED, false, storageOptions);
+const requestedBallot = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_REQUESTED_BALLOT, false, storageOptions);
+const isRegistered = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_REGISTERED, false, storageOptions);
+const iVoted = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_VOTED, false, storageOptions);
 
 </script>
 

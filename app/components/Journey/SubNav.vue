@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { CheckCircle, Circle } from "lucide-vue-next";
+import { CheckCircle, Circle, CircleDot } from "@lucide/vue";
 
 defineProps<{
   mobile?: boolean
@@ -36,11 +36,13 @@ const currentSub = computed(() => {
 
 const isCurrentStep = (step: { page: string }) => step.page === currentSub.value;
 
-const deliveredBallot = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_DELIVERED_BALLOT, false);
-const isInformed = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_INFORMED, false);
-const requestedBallot = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_REQUESTED_BALLOT, false);
-const isRegistered = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_REGISTERED, false);
-const iVoted = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_VOTED, false);
+// The server cannot see localStorage; reading it before mount causes hydration mismatches in the step icons
+const afterMount = { initOnMounted: true };
+const deliveredBallot = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_DELIVERED_BALLOT, false, afterMount);
+const isInformed = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_INFORMED, false, afterMount);
+const requestedBallot = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_REQUESTED_BALLOT, false, afterMount);
+const isRegistered = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_REGISTERED, false, afterMount);
+const iVoted = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_VOTED, false, afterMount);
 
 function isCompleted(step: { page: string }) {
   switch (step.page) {
@@ -69,7 +71,8 @@ function isCompleted(step: { page: string }) {
             class="text-xs"
             :class="{'menu-active': isCurrentStep(step)}"
         >
-          <CheckCircle v-if="isCompleted(step)" class="size-4 text-success" />
+          <CheckCircle v-if="isCompleted(step)" class="size-4 p-0.5 rounded-full bg-success text-success-content" />
+          <CircleDot v-else-if="isCurrentStep(step)" class="size-4" />
           <Circle v-else class="size-4" />
           <span>{{ step.label }}</span>
         </NuxtLink>
@@ -77,7 +80,10 @@ function isCompleted(step: { page: string }) {
     </ul>
   </nav>
   <nav v-else>
-    <ul class="menu menu-horizontal">
+    <!-- Sits on the dark header bar: daisyUI's default menu colors (neutral / base-content) are nearly invisible there -->
+    <ul
+        class="menu menu-horizontal [--menu-active-bg:var(--color-secondary)] [--menu-active-fg:var(--color-secondary-content)] [--color-base-content:var(--color-neutral-content)]"
+    >
     <li v-for="(step) in subPages" :key="step.page">
       <NuxtLink
           :to="`/journey/${step.page}`"
@@ -87,6 +93,7 @@ function isCompleted(step: { page: string }) {
         }"
       >
         <CheckCircle v-if="isCompleted(step)" class="size-4 p-0.5 rounded-full bg-success text-success-content" />
+        <CircleDot v-else-if="isCurrentStep(step)" class="size-4" />
         <Circle v-else class="size-4" />
         <span>{{ step.label }}</span>
       </NuxtLink>
