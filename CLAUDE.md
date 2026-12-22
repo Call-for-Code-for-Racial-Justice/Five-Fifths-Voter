@@ -32,6 +32,8 @@ cp app/.env.example app/.env   # CIVICS_APIKEY, CIVICS_URL
 
 A husky pre-commit hook runs `lint-staged` (ESLint `--fix` on staged `*.js`/`*.vue`). Commits need a DCO sign-off (`git commit -s`).
 
+Never use `overrides` in `package.json` (root or `app/`). Fix dependency conflicts by upgrading or removing packages, or leave the warning until upstream fixes it.
+
 ## Architecture
 
 **Two election data sources merged at runtime.** `app/composables/useElections.ts` combines:
