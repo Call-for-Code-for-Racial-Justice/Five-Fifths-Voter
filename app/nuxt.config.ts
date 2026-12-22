@@ -13,7 +13,6 @@ export default defineNuxtConfig({
     plugins: [tailwindcss()],
     optimizeDeps: {
       include: [
-        "@vue/devtools-kit",
         "@lucide/vue",
         "luxon",
         "vue3-simple-icons",
