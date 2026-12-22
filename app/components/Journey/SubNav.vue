@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { CheckCircle, Circle } from "lucide-vue-next";
+import { CheckCircle, Circle } from "@lucide/vue";
 
 defineProps<{
   mobile?: boolean

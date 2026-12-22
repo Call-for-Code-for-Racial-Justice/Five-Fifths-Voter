@@ -2,7 +2,7 @@
 import titleLogoUrl from "assets/images/five-fifths-voter.svg";
 import { computed, onMounted, ref, watch } from "vue";
 import { useDebounceFn, useMediaQuery, useScroll } from "@vueuse/core";
-import { Menu } from "lucide-vue-next";
+import { Menu } from "@lucide/vue";
 import { GitHubIcon, InstagramIcon } from "vue3-simple-icons";
 
 const isMounted = ref(false);

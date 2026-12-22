@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { AlertTriangle } from "lucide-vue-next";
+import { AlertTriangle } from "@lucide/vue";
 
 const route = useRoute();
 const ffElectionId = computed(() => route.params.ffElectionId as string);

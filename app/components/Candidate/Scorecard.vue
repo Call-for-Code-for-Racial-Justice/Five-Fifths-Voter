@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { AlertTriangle, CheckCircle, ChevronUp, ExternalLink, Info } from "lucide-vue-next";
+import { AlertTriangle, CheckCircle, ChevronUp, ExternalLink, Info } from "@lucide/vue";
 import type { ContentCandidate } from "~/types/candidate";
 
 const props = defineProps<{

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { daysLeftIso, niceIsoDate } from "~/utils/dateFormatter";
-import { MoveLeftIcon } from "lucide-vue-next";
+import { MoveLeftIcon } from "@lucide/vue";
 
 definePageMeta({
   subnavigation: "journey",

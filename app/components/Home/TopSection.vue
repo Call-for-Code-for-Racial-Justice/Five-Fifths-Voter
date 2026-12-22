@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowUpRight as ArrowUpRight } from "lucide-vue-next";
+import { ArrowUpRight as ArrowUpRight } from "@lucide/vue";
 import { useElementVisibility } from "@vueuse/core";
 
 const section = useTemplateRef("section");

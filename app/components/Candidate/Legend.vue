@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Download, Info, MessageSquare } from "lucide-vue-next";
+import { Download, Info, MessageSquare } from "@lucide/vue";
 
 const promptUrl = "/data/ClaudePrompt.md";
 const slackUrl = "https://callforcode.slack.com/archives/C01CDLTU015";

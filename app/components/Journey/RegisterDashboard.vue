@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { AlertCircle, CalendarCheck, Edit, FileText, Mail, RefreshCcw, Scale, Search } from "lucide-vue-next";
+import { AlertCircle, CalendarCheck, Edit, FileText, Mail, RefreshCcw, Scale, Search } from "@lucide/vue";
 import IconYMCA from "~/components/Icon/YMCA.vue";
 import type { FAQ } from "~/types/faq";
 

@@ -3,7 +3,7 @@ import {
   CalendarDays,
   BadgeCheck,
   Info,
-} from "lucide-vue-next";
+} from "@lucide/vue";
 import { daysLeftIso, niceIsoDate } from "~/utils/dateFormatter";
 
 const iVoted = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_VOTED, false);

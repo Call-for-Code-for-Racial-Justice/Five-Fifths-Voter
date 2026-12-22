@@ -9,7 +9,7 @@ import {
   MapPin,
   Eraser,
   Vote,
-} from "lucide-vue-next";
+} from "@lucide/vue";
 import JourneyFAQ from "~/components/Journey/JourneyFAQ.vue";
 import type { FAQ } from "~/types/faq";
 import type { ContentProcedure } from "~/types/procedure";

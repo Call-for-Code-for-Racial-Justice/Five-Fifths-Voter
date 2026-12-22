@@ -1,5 +1,5 @@
 <script setup>
-import { Languages } from "lucide-vue-next";
+import { Languages } from "@lucide/vue";
 
 defineProps({
   headerSize: { type: String, default: "thin" },

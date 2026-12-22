@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowBigRight, BuildingIcon, Download, Flag, MapPinIcon, MessageSquare } from "lucide-vue-next";
+import { ArrowBigRight, BuildingIcon, Download, Flag, MapPinIcon, MessageSquare } from "@lucide/vue";
 import type { ContentElectionRace } from "~/types/election";
 import promptUrl from "~/assets/data/ClaudePrompt.md?url";
 

@@ -7,7 +7,7 @@ import {
   Stamp,
   BadgeCheck,
   MapPin, PackageSearch,
-} from "lucide-vue-next";
+} from "@lucide/vue";
 import JourneyFAQ from "~/components/Journey/JourneyFAQ.vue";
 import type { FAQ } from "~/types/faq";
 

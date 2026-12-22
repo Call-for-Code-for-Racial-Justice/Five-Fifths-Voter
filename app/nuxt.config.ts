@@ -14,7 +14,7 @@ export default defineNuxtConfig({
     optimizeDeps: {
       include: [
         "@vue/devtools-kit",
-        "lucide-vue-next",
+        "@lucide/vue",
         "luxon",
         "vue3-simple-icons",
       ],

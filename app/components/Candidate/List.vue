@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { CheckCircle } from "lucide-vue-next";
+import { CheckCircle } from "@lucide/vue";
 import type { ContentCandidate } from "~/types/candidate";
 import type { ContentElectionRace } from "~/types/election";
 
