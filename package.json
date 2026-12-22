@@ -23,8 +23,5 @@
   },
   "dependencies": {
     "nuxt": "^4.4.8"
-  },
-  "overrides": {
-    "vue-router": "^5.0.3"
   }
 }
