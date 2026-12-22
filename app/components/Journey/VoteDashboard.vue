@@ -6,19 +6,18 @@ import {
 } from "@lucide/vue";
 import { daysLeftIso, niceIsoDate } from "~/utils/dateFormatter";
 
-const iVoted = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_VOTED, false);
-const usaState = useLocalStorage(LOCAL_STORAGE_KEYS.USA_STATE, "");
+// The server cannot see localStorage, so while hydrating wait until mount to read it or the page will not match
+const storageOptions = { initOnMounted: useNuxtApp().isHydrating };
+const iVoted = useLocalStorage(LOCAL_STORAGE_KEYS.VOTER_VOTED, false, storageOptions);
+const usaState = useLocalStorage(LOCAL_STORAGE_KEYS.USA_STATE, "", storageOptions);
 
 // uncomment this for local dev
 // clearNuxtData(`elections-${usaState.value}`);
 const { data: election, status } = await useAsyncData<ContentProcedure>(
-  `elections-${usaState.value}`,
+  () => `elections-${usaState.value}`,
   () => {
     // console.log(`fetching elections for ${usaState.value}`);
     return queryCollection("elections").where("ocdId", "=", `ocd-division/country:us/state:${usaState.value}`).first();
-  },
-  {
-    watch: [usaState],
   },
 );
 
