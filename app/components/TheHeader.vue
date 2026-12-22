@@ -116,7 +116,7 @@ function scrollToId(id: string) {
         </ul>
         <ul
             v-else tabindex="-1"
-            class="dropdown-content menu text-base-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
+            class="dropdown-content menu [--menu-active-bg:var(--color-secondary)] [--menu-active-fg:var(--color-secondary-content)] text-base-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
           <li>
             <NuxtLink
                 id="side-nav-journey"

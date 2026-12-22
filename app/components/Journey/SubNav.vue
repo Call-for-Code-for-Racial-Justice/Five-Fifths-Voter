@@ -71,7 +71,7 @@ function isCompleted(step: { page: string }) {
             class="text-xs"
             :class="{'menu-active': isCurrentStep(step)}"
         >
-          <CheckCircle v-if="isCompleted(step)" class="size-4 text-success" />
+          <CheckCircle v-if="isCompleted(step)" class="size-4 p-0.5 rounded-full bg-success text-success-content" />
           <CircleDot v-else-if="isCurrentStep(step)" class="size-4" />
           <Circle v-else class="size-4" />
           <span>{{ step.label }}</span>
