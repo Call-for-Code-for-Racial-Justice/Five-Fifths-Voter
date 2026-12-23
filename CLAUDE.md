@@ -66,3 +66,11 @@ python tools/validate_scorecard.py <scorecard.yaml> [--race "<race>"]
 ```
 
 Output goes to `out/` (logs in `logs/`); finished scorecards belong under `app/content/candidates/`. The validator reads the issue taxonomy from `scorecard-agent/.claude/skills/scorecard/SKILL.md`.
+
+## Code navigation
+When the jetbrains MCP tools are available:
+- Find definitions with search_symbol and get_symbol_info, not grep.
+- Trace callers with analyze_calls.
+- Rename with rename_refactoring, never find-and-replace.
+- After editing, run get_file_problems on changed files.
+- Always pass projectPath.

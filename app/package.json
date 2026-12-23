@@ -9,7 +9,9 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "lint": "eslint",
-    "lint:fix": "eslint --fix"
+    "lint:fix": "eslint --fix",
+    "validate:content": "node scripts/validate-content.ts",
+    "prebuild": "npm run validate:content"
   },
   "dependencies": {
     "@googlemaps/js-api-loader": "^1.16.8",
@@ -24,6 +26,7 @@
     "@vueuse/nuxt": "^13.3.0",
     "better-sqlite3": "^13.2.0",
     "ibm-cloud-sdk-core": "^5.6.0",
+    "js-yaml": "^4.1.1",
     "lodash": "^4.18.1",
     "luxon": "^3.6.1",
     "markdown-it": "^14.2.0",
@@ -33,7 +36,8 @@
     "tailwindcss": "^4.1.17",
     "vue": "^3.5.22",
     "vue3-simple-icons": "^15.6.0",
-    "winston": "^3.17.0"
+    "winston": "^3.17.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@nuxt/devtools": "^4.4.0",

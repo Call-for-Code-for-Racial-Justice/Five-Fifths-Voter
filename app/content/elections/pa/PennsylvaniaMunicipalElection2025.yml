@@ -4,6 +4,7 @@ description: "Pennsylvania Municipal Election"
 type: "general"
 website: "https://www.pa.gov/agencies/vote/elections"
 guidancePhase: "final"
+fiveFifthsId: "pa-2025-municipal"
 region_code: "PA"
 voting:
   inPersonVotingAvailable: true

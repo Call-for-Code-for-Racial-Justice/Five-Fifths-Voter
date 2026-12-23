@@ -27,6 +27,8 @@ issues:
       url: "https://www.oluforga.com/"
     - label: "Ballotpedia"
       url: "https://ballotpedia.org/Olu_Brown"
+    - label: "Atlanta Press Club debate"
+      url: "https://www.pbs.org/video/georgia-governors-race-democrats-atlanta-press-club-debate-qw0ilx/"
 
 sections:
   - id: "economic-security"
@@ -37,7 +39,7 @@ sections:
         coverage: 3
         position_tag: "Government programs"
         position_type: "pos"
-        source: "debate"
+        source: [2]
       - topic: "Taxation"
         note: "Tax rates, cuts, who pays"
         coverage: 0
@@ -49,13 +51,13 @@ sections:
         coverage: 2
         position_tag: "Increase government support"
         position_type: "pos"
-        source: "debate"
+        source: [2]
       - topic: "Workers & wages"
         note: "Protect unions; fight for working-class communities; senior income poverty addressed"
         coverage: 2
         position_tag: "Expand worker protections"
         position_type: "pos"
-        source: "debate"
+        source: [2]
 
   - id: "civil-rights-justice"
     title: "Civil rights & justice"
@@ -71,7 +73,7 @@ sections:
         coverage: 3
         position_tag: "Pro-choice"
         position_type: "pos"
-        source: "debate"
+        source: [2]
       - topic: "Voting & elections"
         note: "ID laws, ballot access, integrity"
         coverage: 0
@@ -89,7 +91,7 @@ sections:
         coverage: 3
         position_tag: "Expand protections"
         position_type: "pos"
-        source: "debate"
+        source: [2]
 
   - id: "access-services"
     title: "Access & services"
@@ -99,13 +101,13 @@ sections:
         coverage: 3
         position_tag: "Expand public coverage"
         position_type: "pos"
-        source: "debate"
+        source: [2]
       - topic: "Education"
         note: "Start teacher compensation at $50,000; eliminate state income tax for veteran teachers; raise pay for cafeteria workers, bus drivers, custodians; address QBE formula"
         coverage: 3
         position_tag: "Increase public school funding"
         position_type: "pos"
-        source: "debate"
+        source: [2]
       - topic: "Broadband & infrastructure"
         note: "Rural connectivity, roads, utilities"
         coverage: 0

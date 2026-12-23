@@ -1,4 +1,4 @@
-import { z } from "@nuxt/content";
+import { z } from "zod";
 
 export const contentElectionRace = z.object({
   id: z.string(),
@@ -8,7 +8,7 @@ export const contentElectionRace = z.object({
 export const contentElectionSchema = z.object({
   region_code: z.string(),
   ocdId: z.string(),
-  date: z.date(),
+  date: z.iso.date(),
   description: z.string(),
   type: z.string(),
   website: z.string(),
@@ -17,39 +17,38 @@ export const contentElectionSchema = z.object({
   voting: z.object({
     inPersonVotingAvailable: z.boolean(),
     mailBallotsSentAutomatically: z.boolean(),
-    idUrl: z.string().url().nullable(),
+    idUrl: z.url().nullish(),
+    ballotpediaUrl: z.url().optional(),
     early: z.object({
-      url: z.string().url(),
-      startDate: z.date(),
-      endDate: z.date(),
+      url: z.url(),
+      startDate: z.iso.date().nullable(),
+      endDate: z.iso.date().nullable(),
       varies: z.boolean(),
     }),
     byMail: z.object({
-      idInstructions: z.string(),
-      explainerUrl: z.string().url(),
+      idInstructions: z.string().optional(),
+      explainerUrl: z.url(),
       deadline: z.object({
         postmarkedOrReceived: z.string().nullable(),
-        date: z.date(),
+        date: z.iso.date(),
         ballotRequest: z.object({
           postmarkedOrReceived: z.string().nullable(),
-          date: z.date(),
+          date: z.iso.date().nullable(),
           description: z.string().nullable(),
         }),
       }),
     }),
     inPerson: z.object({
       idRequiredAllVoters: z.boolean(),
-      idInstructions: z.string().nullable(),
+      idInstructions: z.string().nullish(),
       electionDay: z.object({
         opening: z.string().nullable(),
         closing: z.string().nullable(),
       }),
     }),
   }),
-  races: z.array(contentElectionRace),
+  races: z.array(contentElectionRace).optional(),
 });
 
-// @ts-expect-error z namespace is defined in @nuxt/content
 export type ContentElection = z.infer<typeof contentElectionSchema>;
-// @ts-expect-error z namespace is defined in @nuxt/content
 export type ContentElectionRace = z.infer<typeof contentElectionRace>;

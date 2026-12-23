@@ -49,6 +49,7 @@ sections:
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
       - topic: "Workers & wages"
         note: "In debate, defended paying police and 'all of our city employees' a 'living wage' amid budget criticism, but this is framed around city labor contracts rather than a broader wage/worker-protection policy."
         coverage: 1
@@ -70,6 +71,7 @@ sections:
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
       - topic: "Voting & elections"
         note: "Asked in debate whether non-citizens (e.g. green card holders) should vote in local elections, she did not take a clear position, saying 'it depends' and that she would need to see the specific proposal. No position found."
         coverage: 1
@@ -81,11 +83,13 @@ sections:
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
       - topic: "LGBTQ+ policy"
         note: "No position found in reviewed sources."
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
 
   - id: "access-services"
     title: "Access & services"
@@ -101,6 +105,7 @@ sections:
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
       - topic: "Broadband & infrastructure"
         note: "Cites launching 'LA's first-ever infrastructure plan' via executive action to address sidewalks, streets, and streetlights neglected for decades; referenced in debate as an ongoing comprehensive infrastructure plan."
         coverage: 3
@@ -116,6 +121,7 @@ sections:
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
       - topic: "Immigration"
         note: "Campaign materials state she has 'been in ICE's face on the streets' and organized local and national mayors 'to stand against ICE and troop deployments.' This reflects a clear stance opposing federal immigration enforcement actions in LA, but does not map cleanly onto the taxonomy's enforcement/pathways tags as written."
         coverage: 2

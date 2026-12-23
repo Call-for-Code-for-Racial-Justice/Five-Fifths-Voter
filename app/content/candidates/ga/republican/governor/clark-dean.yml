@@ -27,6 +27,8 @@ issues:
       url: "https://www.clarkdeanforga.com/"
     - label: "Ballotpedia"
       url: "https://ballotpedia.org/Clark_Dean"
+    - label: "Atlanta Press Club debate"
+      url: "https://www.pbs.org/video/georgia-governors-race-republicans-atlanta-press-club-debate-amx14k/"
 
 sections:
   - id: "economic-security"
@@ -37,19 +39,19 @@ sections:
         coverage: 2
         position_tag: "Market-driven solutions"
         position_type: "pos"
-        source: "both"
+        source: [0, 2]
       - topic: "Taxation"
         note: "Tax rates, cuts, who pays"
         coverage: 2
         position_tag: "Reduce taxes"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Small business & farming"
         note: "Support, capital access, regulation"
         coverage: 1
         position_tag: "Reduce regulation"
         position_type: "pos"
-        source: "debate"
+        source: [2]
       - topic: "Workers & wages"
         note: "Minimum wage, labor protections"
         coverage: 0
@@ -65,7 +67,7 @@ sections:
         coverage: 2
         position_tag: "Increase enforcement"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Reproductive policy"
         note: "Abortion, contraception, medical decisions"
         coverage: 0
@@ -99,19 +101,19 @@ sections:
         coverage: 2
         position_tag: "Mixed approach"
         position_type: "mixed"
-        source: "website"
+        source: [0]
       - topic: "Education"
         note: "Public schools, choice, funding, HBCUs"
         coverage: 2
         position_tag: "Both public and choice"
         position_type: "pos"
-        source: "both"
+        source: [0, 2]
       - topic: "Broadband & infrastructure"
         note: "Rural connectivity, roads, utilities"
         coverage: 2
         position_tag: "Increase public investment"
         position_type: "pos"
-        source: "website"
+        source: [0]
 
   - id: "community-environment"
     title: "Community & environment"
@@ -133,4 +135,4 @@ sections:
         coverage: 2
         position_tag: "Reduce development barriers"
         position_type: "pos"
-        source: "website"
+        source: [0]
