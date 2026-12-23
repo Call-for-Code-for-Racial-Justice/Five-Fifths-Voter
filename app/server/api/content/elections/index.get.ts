@@ -1,7 +1,9 @@
-export default defineEventHandler((event) => {
+export default defineEventHandler(async (event) => {
   const { state, upcoming } = getQuery(event);
   if (typeof state !== "string" || !state) {
     throw createError({ statusCode: 400, statusMessage: "state is required" });
   }
-  return listElections({ state, upcoming: upcoming === "true" });
+  const elections = await listElections({ state, upcoming: upcoming === "true" });
+  cacheContentResponse(event);
+  return elections;
 });

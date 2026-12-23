@@ -5,5 +5,6 @@ export default defineEventHandler(async (event) => {
     typeof race === "string" ? race : undefined,
   );
   if (!candidate) throw createError({ statusCode: 404, statusMessage: "candidate not found" });
+  cacheContentResponse(event);
   return candidate;
 });
