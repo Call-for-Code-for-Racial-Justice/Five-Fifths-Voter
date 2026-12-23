@@ -25,6 +25,8 @@ issues:
   links:
     - label: "Campaign website"
       url: "https://tomwilliamsforga.com/"
+    - label: "Atlanta Press Club debate"
+      url: "https://www.pbs.org/video/georgia-governors-race-republicans-atlanta-press-club-debate-amx14k/"
 
 sections:
   - id: "economic-security"
@@ -35,13 +37,13 @@ sections:
         coverage: 1
         position_tag: "Market-driven solutions"
         position_type: "pos"
-        source: "both"
+        source: [0, 1]
       - topic: "Taxation"
         note: "Fight to reduce state income taxes"
         coverage: 2
         position_tag: "Reduce taxes"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Small business & farming"
         note: "Support, capital access, regulation"
         coverage: 0
@@ -63,31 +65,31 @@ sections:
         coverage: 2
         position_tag: "Increase enforcement"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Reproductive policy"
         note: "'Protect every precious unborn child'; strongest pro-life laws in country"
         coverage: 3
         position_tag: "Pro-life"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Voting & elections"
         note: "Paper ballots, no QR codes, outlaw leadership PACs, ban money in politics"
         coverage: 3
         position_tag: "Strengthen voter verification"
         position_type: "pos"
-        source: "both"
+        source: [0, 1]
       - topic: "Gun policy"
         note: "Defend Second Amendment against local authorities who try to weaken it"
         coverage: 2
         position_tag: "Expand gun rights"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "LGBTQ+ policy"
         note: "Protect women's sports, locker rooms, restrooms from biological males"
         coverage: 2
         position_tag: "Limit or oppose expansions"
         position_type: "pos"
-        source: "website"
+        source: [0]
 
   - id: "access-services"
     title: "Access & services"
@@ -103,7 +105,7 @@ sections:
         coverage: 3
         position_tag: "Support school choice"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Broadband & infrastructure"
         note: "Rural connectivity, roads, utilities"
         coverage: 0
@@ -125,7 +127,7 @@ sections:
         coverage: 2
         position_tag: "Stricter enforcement"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Housing"
         note: "Affordability, development, tenant policy"
         coverage: 0

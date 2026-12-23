@@ -2,8 +2,6 @@ name: Test PR
 
 on:
   pull_request:
-    branches:
-      - main
 
 permissions:
   contents: read
@@ -24,3 +22,5 @@ jobs:
         run: npm install
       - name: lint
         run: npm run lint -w app
+      - name: validate content
+        run: npm run validate:content -w app

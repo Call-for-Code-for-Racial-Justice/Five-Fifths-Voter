@@ -30,6 +30,8 @@ issues:
       url: "https://www.mikethurmond.com/AffordabilityAgenda"
     - label: "Ballotpedia"
       url: "https://ballotpedia.org/Michael_Thurmond"
+    - label: "Atlanta Press Club debate"
+      url: "https://www.pbs.org/video/georgia-governors-race-democrats-atlanta-press-club-debate-qw0ilx/"
 
 sections:
   - id: "economic-security"
@@ -40,25 +42,25 @@ sections:
         coverage: 3
         position_tag: "Government programs"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Taxation"
         note: "Cut state sales tax by half; Georgia EITC; eliminate tampon tax; double deduction on overtime/tips; described sales tax as most regressive tax"
         coverage: 3
         position_tag: "Restructure tax system"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Small business & farming"
         note: "Georgia First for Small Business; help GA businesses compete for state contracts; Feeding the 5000 model partnering with local farmers; Hire Local requirement for state incentive recipients"
         coverage: 3
         position_tag: "Increase government support"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Workers & wages"
         note: "Raise minimum wage to $20/hour by 2030; strengthen equal pay enforcement; reward work not tax it"
         coverage: 3
         position_tag: "Raise minimum wage"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
 
   - id: "civil-rights-justice"
     title: "Civil rights & justice"
@@ -68,13 +70,13 @@ sections:
         coverage: 2
         position_tag: "Invest in prevention"
         position_type: "pos"
-        source: "website"
+        source: [1]
       - topic: "Reproductive policy"
         note: "Protect mothers and babies; fully fund 12 months postpartum Medicaid; expand midwife access; address maternal health disparities"
         coverage: 2
         position_tag: "Pro-choice"
         position_type: "pos"
-        source: "website"
+        source: [1]
       - topic: "Voting & elections"
         note: "ID laws, ballot access, integrity"
         coverage: 0
@@ -102,19 +104,19 @@ sections:
         coverage: 3
         position_tag: "Expand public coverage"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Education"
         note: "Fully fund QBE with poverty weight; 50 career academies; freeze in-state tuition; free AI certification; Oglethorpe internship program; universal free school meals; first former school superintendent candidate"
         coverage: 3
         position_tag: "Increase public school funding"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Broadband & infrastructure"
         note: "Advance passenger rail Atlanta to Savannah; protect Georgia water supply; encourage renewable energy to reduce utility costs; require data centers to pay grid upgrade costs"
         coverage: 3
         position_tag: "Increase public investment"
         position_type: "pos"
-        source: "website"
+        source: [1]
 
   - id: "community-environment"
     title: "Community & environment"
@@ -124,7 +126,7 @@ sections:
         coverage: 3
         position_tag: "Balance both"
         position_type: "mixed"
-        source: "website"
+        source: [1]
       - topic: "Immigration"
         note: "Enforcement, pathways, local policy"
         coverage: 0
@@ -136,4 +138,4 @@ sections:
         coverage: 3
         position_tag: "Increase government programs"
         position_type: "pos"
-        source: "website"
+        source: [1]

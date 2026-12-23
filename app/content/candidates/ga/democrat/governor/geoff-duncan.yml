@@ -30,6 +30,8 @@ issues:
       url: "https://www.duncanforgeorgia.com/issues/"
     - label: "Ballotpedia"
       url: "https://ballotpedia.org/Geoff_Duncan"
+    - label: "Atlanta Press Club debate"
+      url: "https://www.pbs.org/video/georgia-governors-race-democrats-atlanta-press-club-debate-qw0ilx/"
 
 sections:
   - id: "economic-security"
@@ -40,25 +42,25 @@ sections:
         coverage: 3
         position_tag: "Government programs"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Taxation"
         note: "Smart, practical solutions that deliver real relief; opposes tariffs raising costs; no explicit state tax rate position found"
         coverage: 1
         position_tag: "Mixed approach"
         position_type: "mixed"
-        source: "website"
+        source: [1]
       - topic: "Small business & farming"
         note: "Cut unnecessary red tape; expand capital access; push back against tariffs; fair access to contracting for minority business owners; inclusive growth strategy"
         coverage: 3
         position_tag: "Mixed approach"
         position_type: "mixed"
-        source: "website"
+        source: [1]
       - topic: "Workers & wages"
         note: "Expand apprenticeship pathways; skills-based credentialing; diverse hiring in state government; endorsed by IBEW Local 613 and Southern Regional Council of Carpenters"
         coverage: 2
         position_tag: "Expand worker protections"
         position_type: "pos"
-        source: "website"
+        source: [1]
 
   - id: "civil-rights-justice"
     title: "Civil rights & justice"
@@ -74,25 +76,25 @@ sections:
         coverage: 3
         position_tag: "Pro-choice"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Voting & elections"
         note: "Stood up to Trump on 2020 election; bipartisan independent redistricting commission; people should pick representatives not the other way around"
         coverage: 3
         position_tag: "Expand ballot access"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Gun policy"
         note: "Explicitly stated was wrong to oppose common sense gun legislation as Republican; now supports gun legislation"
         coverage: 2
         position_tag: "Increase gun regulations"
         position_type: "pos"
-        source: "debate"
+        source: [3]
       - topic: "LGBTQ+ policy"
         note: "LGBTQ+ community deserves same rights as everyone else; supported hate crimes legislation; will have most diverse governor's cabinet in Georgia history"
         coverage: 3
         position_tag: "Expand protections"
         position_type: "pos"
-        source: "debate"
+        source: [3]
 
   - id: "access-services"
     title: "Access & services"
@@ -102,19 +104,19 @@ sections:
         coverage: 3
         position_tag: "Expand public coverage"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Education"
         note: "Modernize QBE K-12 funding; expand early childhood via CAPS program; improve reimbursement rates; bridge to college and careers; universal school meals; strengthen career pipelines"
         coverage: 3
         position_tag: "Increase public school funding"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Broadband & infrastructure"
         note: "Modernize infrastructure across metro and rural regions; public investment follows opportunity not just geography; passenger rail and connectivity implied through economic agenda"
         coverage: 2
         position_tag: "Increase public investment"
         position_type: "pos"
-        source: "website"
+        source: [1]
 
   - id: "community-environment"
     title: "Community & environment"
@@ -130,10 +132,10 @@ sections:
         coverage: 3
         position_tag: "Expand legal pathways"
         position_type: "pos"
-        source: "website"
+        source: [1]
       - topic: "Housing"
         note: "Accelerate responsible housing development; reduce unnecessary building barriers; prioritize workforce housing near job centers; wrap-around services for working homeless; cited Atlanta and Dundee Cottages Savannah as models"
         coverage: 3
         position_tag: "Increase government programs"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]

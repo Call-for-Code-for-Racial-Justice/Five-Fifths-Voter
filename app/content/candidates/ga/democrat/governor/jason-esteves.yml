@@ -30,6 +30,8 @@ issues:
       url: "https://www.jasonesteves.com/priorities/"
     - label: "Ballotpedia"
       url: "https://ballotpedia.org/Jason_Esteves"
+    - label: "Atlanta Press Club debate"
+      url: "https://www.pbs.org/video/georgia-governors-race-democrats-atlanta-press-club-debate-qw0ilx/"
 
 sections:
   - id: "economic-security"
@@ -40,25 +42,25 @@ sections:
         coverage: 3
         position_tag: "Government programs"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Taxation"
         note: "Redirect data center tax handouts to taxpayers; cut property taxes for seniors; make commercial properties pay fair share"
         coverage: 3
         position_tag: "Restructure tax system"
         position_type: "pos"
-        source: "debate"
+        source: [3]
       - topic: "Small business & farming"
         note: "Small business owner himself; prioritize local small businesses; capital access; state contract access for small businesses"
         coverage: 3
         position_tag: "Increase government support"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Workers & wages"
         note: "Raise minimum wage to at least $15/hour (stated in debate); invest in state employee pay raises"
         coverage: 3
         position_tag: "Raise minimum wage"
         position_type: "pos"
-        source: "debate"
+        source: [3]
 
   - id: "civil-rights-justice"
     title: "Civil rights & justice"
@@ -74,13 +76,13 @@ sections:
         coverage: 3
         position_tag: "Pro-choice"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Voting & elections"
         note: "Fight for democracy; opposed Trump election claims"
         coverage: 2
         position_tag: "Expand ballot access"
         position_type: "pos"
-        source: "debate"
+        source: [3]
       - topic: "Gun policy"
         note: "Ownership rights, regulations, safety"
         coverage: 0
@@ -102,13 +104,13 @@ sections:
         coverage: 3
         position_tag: "Expand public coverage"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Education"
         note: "Fully fund public schools; no vouchers (stop SB 82-style siphoning); universal childcare for 3–4 year olds; modernize QBE; increase teacher pay; Black Men's Agenda"
         coverage: 3
         position_tag: "Increase public school funding"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]
       - topic: "Broadband & infrastructure"
         note: "Rural connectivity, roads, utilities"
         coverage: 0
@@ -136,4 +138,4 @@ sections:
         coverage: 3
         position_tag: "Increase government programs"
         position_type: "pos"
-        source: "both"
+        source: [1, 3]

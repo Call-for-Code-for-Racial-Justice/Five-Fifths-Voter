@@ -27,6 +27,8 @@ issues:
       url: "https://bradforgeorgia.com/"
     - label: "Ballotpedia"
       url: "https://ballotpedia.org/Brad_Raffensperger"
+    - label: "Atlanta Press Club debate"
+      url: "https://www.pbs.org/video/georgia-governors-race-republicans-atlanta-press-club-debate-amx14k/"
 
 sections:
   - id: "economic-security"
@@ -37,19 +39,19 @@ sections:
         coverage: 3
         position_tag: "Market-driven solutions"
         position_type: "pos"
-        source: "both"
+        source: [0, 2]
       - topic: "Taxation"
         note: "Cap property taxes; eliminate income tax; end non-essential property taxes for seniors"
         coverage: 3
         position_tag: "Reduce taxes"
         position_type: "pos"
-        source: "both"
+        source: [0, 2]
       - topic: "Small business & farming"
         note: "Tax free zones for depressed communities; incentivize reshoring"
         coverage: 2
         position_tag: "Market-driven solutions"
         position_type: "pos"
-        source: "both"
+        source: [0, 2]
       - topic: "Workers & wages"
         note: "Minimum wage, labor protections"
         coverage: 0
@@ -65,7 +67,7 @@ sections:
         coverage: 3
         position_tag: "Increase enforcement"
         position_type: "pos"
-        source: "both"
+        source: [0, 2]
       - topic: "Reproductive policy"
         note: "Abortion, contraception, medical decisions"
         coverage: 0
@@ -77,19 +79,19 @@ sections:
         coverage: 3
         position_tag: "Strengthen voter verification"
         position_type: "pos"
-        source: "both"
+        source: [0, 2]
       - topic: "Gun policy"
         note: "Explicitly states 'stand firm against any effort to undermine gun rights'"
         coverage: 2
         position_tag: "Expand gun rights"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "LGBTQ+ policy"
         note: "Ban puberty blockers and gender surgeries for minors; ban biological males in female sports"
         coverage: 3
         position_tag: "Limit or oppose expansions"
         position_type: "pos"
-        source: "website"
+        source: [0]
 
   - id: "access-services"
     title: "Access & services"
@@ -99,13 +101,13 @@ sections:
         coverage: 2
         position_tag: "Expand private options"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Education"
         note: "School choice; double school safety grants to $100k; end woke curricula"
         coverage: 3
         position_tag: "Support school choice"
         position_type: "pos"
-        source: "both"
+        source: [0, 2]
       - topic: "Broadband & infrastructure"
         note: "Rural connectivity, roads, utilities"
         coverage: 0
@@ -127,10 +129,10 @@ sections:
         coverage: 3
         position_tag: "Stricter enforcement"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Housing"
         note: "Repeal closing cost taxes; tax incentives to reduce cost burden"
         coverage: 2
         position_tag: "Mixed approach"
         position_type: "mixed"
-        source: "website"
+        source: [0]

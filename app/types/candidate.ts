@@ -1,4 +1,4 @@
-import { z } from "@nuxt/content";
+import { z } from "zod";
 
 export const contentSectionItemSchema = z.object({
   topic: z.string(),
@@ -6,7 +6,7 @@ export const contentSectionItemSchema = z.object({
   coverage: z.number(),
   position_tag: z.string().nullable(),
   position_type: z.enum(["pos", "neg", "mixed", "none"]),
-  source: z.union([z.string(), z.array(z.number())]).nullable(),
+  source: z.union([z.int(), z.array(z.int())]).nullable(), // index(es) into issues.links
 });
 
 export const contentSectionSchema = z.object({
@@ -22,29 +22,28 @@ export const contentCandidateSchema = z.object({
   race: z.string(), // display name
   race_id: z.string(), // slug
   party: z.string(),
-  primary: z.string().nullable(),
+  primary: z.string().nullish(),
   office_sought: z.string(),
   district: z.string().nullable(),
   region: z.string(),
   incumbent: z.boolean(),
   debate_participant: z.boolean(),
   avatar_initials: z.string(),
-  avatar_url: z.string().nullable(),
-  ballot_order: z.number(),
+  avatar_url: z.string().nullish(),
+  ballot_order: z.number().optional(),
   issues: z.object({
     clarity: z.string(),
     sources_count: z.number(),
     sources_list: z.array(z.string()),
-    last_updated: z.date(),
-    callout: z.string(),
+    last_updated: z.iso.date(),
+    callout: z.string().optional(),
     data_note: z.string().optional(),
     links: z.array(z.object({
       label: z.string(),
-      url: z.string().url(),
+      url: z.url(),
     })),
   }),
   sections: z.array(contentSectionSchema),
 });
 
-// @ts-expect-error z namespace is defined in @nuxt/content
 export type ContentCandidate = z.infer<typeof contentCandidateSchema>;

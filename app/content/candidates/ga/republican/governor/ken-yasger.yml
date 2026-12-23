@@ -28,6 +28,8 @@ issues:
       url: "https://www.kenforgeorgia.com/"
     - label: "Ballotpedia"
       url: "https://ballotpedia.org/Ken_Yasger"
+    - label: "Atlanta Press Club debate"
+      url: "https://www.pbs.org/video/georgia-governors-race-republicans-atlanta-press-club-debate-amx14k/"
 
 sections:
   - id: "economic-security"
@@ -38,13 +40,13 @@ sections:
         coverage: 2
         position_tag: "Market-driven solutions"
         position_type: "pos"
-        source: "both"
+        source: [0, 2]
       - topic: "Taxation"
         note: "Eliminate Georgia income tax; temporary gas tax suspension"
         coverage: 3
         position_tag: "Reduce taxes"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Small business & farming"
         note: "Support, capital access, regulation"
         coverage: 0
@@ -66,7 +68,7 @@ sections:
         coverage: 1
         position_tag: "Mixed approach"
         position_type: "mixed"
-        source: "debate"
+        source: [2]
       - topic: "Reproductive policy"
         note: "Abortion, contraception, medical decisions"
         coverage: 0
@@ -106,7 +108,7 @@ sections:
         coverage: 3
         position_tag: "Increase public school funding"
         position_type: "pos"
-        source: "website"
+        source: [0]
       - topic: "Broadband & infrastructure"
         note: "Rural connectivity, roads, utilities"
         coverage: 0
@@ -128,7 +130,7 @@ sections:
         coverage: 1
         position_tag: "Stricter enforcement"
         position_type: "pos"
-        source: "debate"
+        source: [2]
       - topic: "Housing"
         note: "Affordability, development, tenant policy"
         coverage: 0

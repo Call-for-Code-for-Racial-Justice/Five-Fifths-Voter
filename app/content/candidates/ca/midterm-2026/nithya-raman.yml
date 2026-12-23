@@ -55,6 +55,7 @@ sections:
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
 
   - id: "civil-rights-justice"
     title: "Civil rights & justice"
@@ -64,11 +65,13 @@ sections:
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
       - topic: "Reproductive policy"
         note: "No position found in reviewed sources."
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
       - topic: "Voting & elections"
         note: "Cites having 'established independent redistricting in LA to end gerrymandering' as a completed accomplishment, though this is about redistricting process rather than ballot access or voter verification specifically."
         coverage: 1
@@ -80,11 +83,13 @@ sections:
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
       - topic: "LGBTQ+ policy"
         note: "No position found in reviewed sources."
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
 
   - id: "access-services"
     title: "Access & services"
@@ -94,11 +99,13 @@ sections:
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
       - topic: "Education"
         note: "No position found in reviewed sources."
         coverage: 0
         position_tag: null
         position_type: "none"
+        source: null
       - topic: "Broadband & infrastructure"
         note: "In debate and interview, criticizes the city for tens of thousands of broken streetlights and potholes with long repair timelines, and campaign site commits to fixing potholes, paving roads, and turning on streetlights, but does not lay out a specific infrastructure funding/investment mechanism comparable to Bass's Comprehensive Infrastructure Plan."
         coverage: 2

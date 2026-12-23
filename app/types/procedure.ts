@@ -1,4 +1,4 @@
-import { z } from "@nuxt/content";
+import { z } from "zod";
 
 export const contentProcedureSchema = z.object({
   region_code: z.string(),
@@ -12,28 +12,28 @@ export const contentProcedureSchema = z.object({
     election_day: z.boolean(),
     online: z.boolean(),
     under18: z.boolean(),
-    under18key: z.string().default("yes"),
-    formerlyIncarcerated: z.boolean(),
-    felon_link: z.string().url(),
-    mail_link: z.string().url(),
-    online_link: z.string().url(),
-    change_party_link: z.string().url(),
-    check_link: z.string().url(),
-    more_link: z.string().url(),
+    under18key: z.string().optional(), // i18n key or text; pages fall back to "yes"
+    formerlyIncarcerated: z.boolean().optional(),
+    youth_link: z.url().nullish(),
+    felon_link: z.url().nullish(),
+    mail_link: z.url().nullish(),
+    online_link: z.url().nullish(),
+    change_party_link: z.url().nullish(),
+    check_link: z.url().nullish(),
+    more_link: z.url().nullish(),
   }),
   mail_in: z.object({
     any_reason: z.boolean(),
     without_notary: z.boolean(),
     id_needed: z.boolean(),
     dropoff: z.boolean(),
-    dropoff_link: z.string().url(),
-    id_explainer: z.string(),
-    id_link: z.string().url(),
-    request_link: z.string().url(),
-    track_link: z.string().url(),
-    more_link: z.string().url(),
+    dropoff_link: z.url().nullish(),
+    id_explainer: z.string().nullish(),
+    id_link: z.url().nullish(),
+    request_link: z.url().nullish(),
+    track_link: z.url().nullish(),
+    more_link: z.url().nullish(),
   }),
 });
 
-// @ts-expect-error z namespace is defined in @nuxt/content
 export type ContentProcedure = z.infer<typeof contentProcedureSchema>;
