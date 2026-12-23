@@ -2,6 +2,7 @@
 import { AlertCircle, CalendarCheck, Edit, FileText, Mail, RefreshCcw, Scale, Search } from "@lucide/vue";
 import IconYMCA from "~/components/Icon/YMCA.vue";
 import type { FAQ } from "~/types/faq";
+import type { ContentProcedure } from "~/types/procedure";
 
 // The server cannot see localStorage, so while hydrating wait until mount to read it or the page will not match
 const storageOptions = { initOnMounted: useNuxtApp().isHydrating };
@@ -11,11 +12,11 @@ const { t } = useI18n();
 
 // uncomment this for local dev
 // clearNuxtData(`procedures-${usaState.value}`);
-const { data: content, status } = await useAsyncData<ContentProcedure>(
+const { data: content, status } = await useAsyncData(
   () => `procedures-${usaState.value}`,
-  () => {
-    // console.log(`fetching procedures for ${usaState.value}`);
-    return queryCollection("procedures").where("region_code", "=", usaState.value).first();
+  async () => {
+    if (!usaState.value) return null;
+    return $fetch<ContentProcedure>(`/api/content/procedures/${encodeURIComponent(usaState.value)}`);
   },
 );
 const checkRegLink = computed(() => {

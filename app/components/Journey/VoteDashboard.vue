@@ -4,6 +4,7 @@ import {
   BadgeCheck,
   Info,
 } from "@lucide/vue";
+import type { ContentElection } from "~/types/election";
 import { daysLeftIso, niceIsoDate } from "~/utils/dateFormatter";
 
 // The server cannot see localStorage, so while hydrating wait until mount to read it or the page will not match
@@ -13,11 +14,14 @@ const usaState = useLocalStorage(LOCAL_STORAGE_KEYS.USA_STATE, "", storageOption
 
 // uncomment this for local dev
 // clearNuxtData(`elections-${usaState.value}`);
-const { data: election, status } = await useAsyncData<ContentProcedure>(
+const { data: election, status } = await useAsyncData(
   () => `elections-${usaState.value}`,
-  () => {
-    // console.log(`fetching elections for ${usaState.value}`);
-    return queryCollection("elections").where("ocdId", "=", `ocd-division/country:us/state:${usaState.value}`).first();
+  async () => {
+    if (!usaState.value) return null;
+    const elections = await $fetch<ContentElection[]>("/api/content/elections", {
+      query: { state: usaState.value, upcoming: true },
+    });
+    return elections[0] ?? null;
   },
 );
 

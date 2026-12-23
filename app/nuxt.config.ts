@@ -24,7 +24,6 @@ export default defineNuxtConfig({
     "@nuxtjs/i18n",
     "@pinia/nuxt",
     "@nuxt/eslint",
-    "@nuxt/content",
     "@vueuse/nuxt",
     "nuxt-eslint-globals",
   ],
@@ -95,10 +94,9 @@ export default defineNuxtConfig({
     strategy: "no_prefix",
   },
 
-  content: {
-    preview: {
-      api: "https://api.nuxt.studio",
-    },
+  nitro: {
+    // Curated YAML, read by server/utils/contentStore.ts
+    serverAssets: [{ baseName: "content", dir: "~~/content" }],
   },
 
   compatibilityDate: "2025-04-23",

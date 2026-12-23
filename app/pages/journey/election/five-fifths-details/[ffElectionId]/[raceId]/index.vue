@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { AlertTriangle } from "@lucide/vue";
+import type { ContentCandidate } from "~/types/candidate";
 
 const route = useRoute();
 const ffElectionId = computed(() => route.params.ffElectionId as string);
@@ -23,11 +24,7 @@ useSeoMeta({
 
 const { data: candidates, status } = await useAsyncData(
   () => `candidates-${raceId.value}`,
-  () =>
-    queryCollection("candidates")
-      .where("race_id", "=", raceId.value)
-      .order("ballot_order", "ASC")
-      .all(),
+  () => $fetch<ContentCandidate[]>("/api/content/candidates", { query: { race: raceId.value } }),
   { watch: [raceId] },
 );
 </script>

@@ -20,13 +20,11 @@ export const useElections = async () => {
     async () => {
       if (!usaState.value) return [];
       const sevenDaysAgo = DateTime.now().minus({ days: 7 });
-      const sevenDaysAgoIso = sevenDaysAgo.toSQLDate();
 
       const [contentData, apiData] = await Promise.all([
-        queryCollection("elections")
-          .where("ocdId", "=", `ocd-division/country:us/state:${usaState.value.toLowerCase()}`)
-          .where("date", ">=", sevenDaysAgoIso)
-          .all(),
+        $fetch<ContentElection[]>("/api/content/elections", {
+          query: { state: usaState.value, upcoming: true },
+        }),
         $fetch<CivicElectionsResponse>("/api/elections").catch(() => ({ elections: [] })),
       ]);
 

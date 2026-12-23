@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
+    "dev": "npm run dev -w app",
+    "build": "npm run build -w app",
+    "preview": "npm run preview -w app",
     "dev:e2e": "cypress open --e2e",
     "local:e2e": "cypress run --e2e",
     "prepare": "husky",
