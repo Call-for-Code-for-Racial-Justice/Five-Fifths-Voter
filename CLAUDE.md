@@ -35,6 +35,8 @@ A husky pre-commit hook runs `lint-staged` (ESLint `--fix` on staged `*.js`/`*.v
 
 Never use `overrides` in `package.json` (root or `app/`). Fix dependency conflicts by upgrading or removing packages, or leave the warning until upstream fixes it.
 
+Known harmless warning: `npm install` may print `ERESOLVE overriding peer dependency` for `@vitejs/devtools-kit`. `@nuxt/devtools` v4 brings in 0.9.x, but `@unhead/bundler` (via `nuxt`) has an optional peer range of `^0.7.6`. The fix has to come from Unhead. Check with `npm view @unhead/bundler version peerDependencies.@vitejs/devtools-kit`; once the range includes 0.9, run `npm update` and delete this note. Don't add `@vitejs/devtools` to `app/package.json`; `@nuxt/devtools` already installs it.
+
 ## Architecture
 
 **Two election data sources merged at runtime.** `app/composables/useElections.ts` combines:
