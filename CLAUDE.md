@@ -17,6 +17,7 @@ npm run build -w app        # production build
 npm run preview -w app      # serve the build (used by CI e2e)
 npm run lint -w app         # ESLint (what CI runs on PRs)
 npm run lint:fix -w app
+npm run validate:content -w app   # check content YAML (also runs in CI and before builds)
 
 npm run dev:e2e             # Cypress interactive (expects app on :4007)
 npm run local:e2e           # Cypress headless, all specs
@@ -37,12 +38,12 @@ Never use `overrides` in `package.json` (root or `app/`). Fix dependency conflic
 ## Architecture
 
 **Two election data sources merged at runtime.** `app/composables/useElections.ts` combines:
-1. Curated Five Fifths content: YAML files queried via `@nuxt/content` (`queryCollection("elections")`), filtered by the user's state (stored in localStorage) and date.
+1. Curated Five Fifths content: YAML files served by `/api/content/...`, filtered by the user's state (stored in localStorage) and date.
 2. Google Civic Information API, proxied through `app/server/api/elections.get.js` / `voterInfo.get.js`. `server/middleware/10.verifyCivics.js` injects `CIVICS_URL`/`CIVICS_APIKEY` into `event.context.civics` for those routes. Responses are cached with `defineCachedEventHandler` (pass `?invalidate=true` to bust). Test/debug Civic elections (ids 2000, 1001, names matching "test") are hidden unless `NUXT_PUBLIC_CIVIC_DEBUG` is set.
 
 Routes reflect this split: `pages/journey/election/civic-details/[civicId]` for API elections vs. `pages/journey/election/five-fifths-details/[ffElectionId]/[raceId]/[candidateId]` for content elections.
 
-**Content collections** (`app/content.config.ts`) are validated by zod schemas in `app/types/` — editing YAML that doesn't match the schema breaks the build:
+**Curated content** is YAML bundled as Nitro server assets and held in memory by `server/utils/contentStore.ts`, the only file that knows where the data lives. Pages read it through `server/api/content/` (`procedures/[state]`, `elections?state=&upcoming=true`, `elections/[id]`, `candidates?race=`, `candidates/[id]?race=`). `app/scripts/validate-content.ts` checks it against the zod schemas in `app/types/`; YAML that doesn't match fails lint CI and the build:
 - `content/elections/<state>/*.yml` (and some top-level `<state>-<year>-midterms.yaml`) → `types/election.ts`. Each has a `fiveFifthsId`, `ocdId`, voting deadlines/ID rules, and a `races` list.
 - `content/candidates/<state>/<election-or-party>/*.yml` → `types/candidate.ts`. Candidate scorecards with `race_id` linking to an election race, plus `issues`/`sections` of scored positions.
 - `content/procedures/<State>.yml` → `types/procedure.ts`. Per-state registration/voting procedures.

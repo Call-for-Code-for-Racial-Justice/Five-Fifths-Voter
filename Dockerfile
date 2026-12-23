@@ -1,7 +1,5 @@
 FROM docker.io/node:24-alpine AS base
 FROM base AS builder
-# npm runs node-gyp for better-sqlite3 even when its prebuilt binary is used
-RUN apk add --no-cache python3 make g++
 WORKDIR /mono
 COPY app app
 COPY package.json .

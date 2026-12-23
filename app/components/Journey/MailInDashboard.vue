@@ -10,6 +10,7 @@ import {
 } from "@lucide/vue";
 import JourneyFAQ from "~/components/Journey/JourneyFAQ.vue";
 import type { FAQ } from "~/types/faq";
+import type { ContentProcedure } from "~/types/procedure";
 
 // The server cannot see localStorage, so while hydrating wait until mount to read it or the page will not match
 const storageOptions = { initOnMounted: useNuxtApp().isHydrating };
@@ -19,11 +20,11 @@ const { t } = useI18n();
 
 // uncomment this for local dev
 // clearNuxtData(`procedures-${usaState.value}`);
-const { data: content, status } = await useAsyncData<ContentProcedure>(
+const { data: content, status } = await useAsyncData(
   () => `procedures-${usaState.value}`,
-  () => {
-    // console.log(`fetching procedures for ${usaState.value}`);
-    return queryCollection("procedures").where("region_code", "=", usaState.value).first();
+  async () => {
+    if (!usaState.value) return null;
+    return $fetch<ContentProcedure>(`/api/content/procedures/${encodeURIComponent(usaState.value)}`);
   },
 );
 const requestBallotLink = computed(() => content.value?.mail_in?.request_link || "https://www.vote.org/absentee-ballot/");

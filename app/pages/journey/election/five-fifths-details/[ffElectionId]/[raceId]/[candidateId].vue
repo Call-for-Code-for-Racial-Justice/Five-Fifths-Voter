@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { AlertCircle } from "@lucide/vue";
+import type { ContentCandidate } from "~/types/candidate";
 
 const route = useRoute();
 const ffElectionId = computed(() => route.params.ffElectionId as string);
@@ -10,16 +11,10 @@ const { election, electionStatus } = await useElectionByFfId(ffElectionId);
 
 const { data: candidate, status } = await useAsyncData(
   () => `candidate-${candidateId.value}-${raceId.value}`,
-  () => {
-    let query = queryCollection("candidates")
-      .where("fiveFifthsId", "=", candidateId.value);
-
-    if (raceId.value !== "r") {
-      query = query.where("race_id", "=", raceId.value);
-    }
-
-    return query.first();
-  },
+  () => $fetch<ContentCandidate>(`/api/content/candidates/${encodeURIComponent(candidateId.value)}`, {
+    // "r" is a placeholder used by old links that did not include the race
+    query: { race: raceId.value === "r" ? undefined : raceId.value },
+  }),
   { watch: [candidateId, raceId] },
 );
 

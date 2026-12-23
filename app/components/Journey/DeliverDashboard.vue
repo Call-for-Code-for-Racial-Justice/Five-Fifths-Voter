@@ -22,11 +22,11 @@ const { t } = useI18n();
 
 // uncomment this for local dev
 // clearNuxtData(`procedures-${usaState.value}`);
-const { data: content, status } = await useAsyncData<ContentProcedure>(
+const { data: content, status } = await useAsyncData(
   () => `procedures-${usaState.value}`,
-  () => {
-    // console.log(`fetching procedures for ${usaState.value}`);
-    return queryCollection("procedures").where("region_code", "=", usaState.value).first();
+  async () => {
+    if (!usaState.value) return null;
+    return $fetch<ContentProcedure>(`/api/content/procedures/${encodeURIComponent(usaState.value)}`);
   },
 );
 const requestBallotLink = computed(() => content.value?.mail_in?.request_link ?? "https://www.vote.org/absentee-ballot/");
