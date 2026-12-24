@@ -60,7 +60,11 @@ const raceIds = new Set(elections.flatMap(({ data }) => (data.races ?? []).map(r
 for (const { file, data } of candidates) {
   if (!raceIds.has(data.race_id)) warnings.push(`${file}: race_id "${data.race_id}" is not listed in any election`);
 
-  const linkCount = data.issues.links.length;
+  const { sources_count, sources_list, links } = data.issues;
+  const linkCount = links.length;
+  if (sources_count !== linkCount || sources_list.length !== linkCount) {
+    errors.push(`${file}: issues: sources_count (${sources_count}), sources_list (${sources_list.length}) and links (${linkCount}) must all match`);
+  }
   for (const section of data.sections) {
     for (const item of section.items) {
       for (const index of [item.source ?? []].flat()) {

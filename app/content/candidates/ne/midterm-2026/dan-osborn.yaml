@@ -13,13 +13,14 @@ avatar_initials: "DO"
 ballot_order: 2
 issues:
   clarity: "Highly detailed and specific on economic, healthcare, and anti-corruption policy, often citing named bills; largely undocumented in reviewed sources on criminal justice, education, broadband, gun policy, LGBTQ+ policy, reproductive policy, and environment/energy"
-  sources_count: 5
+  sources_count: 6
   sources_list:
     - "Nebraska State Fair U.S. Senate debate (Nebraska Examiner, Sept. 1, 2026)"
+    - "News coverage of the Clearwater campaign stop (Summerland Advocate, 2026)"
+    - "News coverage of the Nebraska Fairness Plan rollout (Chadron Radio, 2026)"
+    - "Ballotpedia candidate page"
     - "Campaign website: 'Nebraska Fairness Plan' six-pillar platform (osbornforsenate.com/fairnessplan)"
     - "Campaign website: 'Protect Our Paychecks, Social Security, and Healthcare' detailed policy page (osbornforsenate.com)"
-    - "News coverage of platform rollout events (Chadron Radio; Summerland Advocate, 2026)"
-    - "Ballotpedia candidate page"
   last_updated: "2026-09-02"
   callout: "Dan Osborn is a Nonpartisan/independent candidate for U.S. Senate in Nebraska, a former industrial mechanic and union leader (BCTGM Local 50G) who led the 2021 Kellogg's strike in Omaha and previously served in the U.S. Navy and Nebraska Army National Guard. He narrowly lost a 2024 Senate bid to Sen. Deb Fischer and is now challenging incumbent Republican Pete Ricketts. His platform centers on anti-corruption reform, protecting Social Security and worker pay, and breaking up corporate consolidation in healthcare and agriculture."
   links:

@@ -16,10 +16,11 @@ issues:
   issues_addressed: 7
   issues_total: 13
   clarity: "General — themes over specifics in debate; website minimal"
-  sources_count: 2
+  sources_count: 3
   sources_list:
-    - "Atlanta Press Club debate transcript (primary)"
     - "oluforga.com (minimal content rendered)"
+    - "Ballotpedia candidate page"
+    - "Atlanta Press Club debate transcript (primary)"
   last_updated: "2026-05-01"
   callout: "Brown is a pastor and small business owner who framed nearly every position through a faith-and-community lens. Strong on Medicaid expansion, reproductive rights, LGBTQ+ protections, and teacher pay. His website rendered minimal content; debate is the primary source. He also explicitly apologized to the LGBTQ+ community on behalf of the legislature."
   links:

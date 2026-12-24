@@ -13,13 +13,19 @@ avatar_initials: "PR"
 ballot_order: 1
 issues:
   clarity: "Detailed and specific on taxation, immigration/border security, agriculture, and law enforcement; largely undocumented in reviewed sources on education, broadband, and voting/elections"
-  sources_count: 5
+  sources_count: 11
   sources_list:
     - "Nebraska State Fair U.S. Senate debate (Nebraska Examiner, Sept. 1, 2026)"
-    - "U.S. Senate floor speeches and press-call transcripts published by Sen. Ricketts's office (ricketts.senate.gov, Jan. 2025 - June 2026)"
+    - "Senate floor speech: DHS funding (ricketts.senate.gov, Feb. 11, 2026)"
+    - "Senate floor speech: ROAD to Housing Act (ricketts.senate.gov, Feb. 5, 2026)"
+    - "Senate floor speech: Working Families Tax Cuts (ricketts.senate.gov, June 26, 2026)"
+    - "Press call transcript: 2025 Senate priorities (ricketts.senate.gov, Jan. 8, 2025)"
     - "Kearney town hall (Nebraska Public Media, April 24, 2025)"
     - "Nebraska Examiner candidate profile (Nov. 12, 2025)"
-    - "Campaign website 'Delivering for Nebraska' issues pages (petericketts.com)"
+    - "Campaign website: Cutting Taxes (petericketts.com)"
+    - "Campaign website: Keeping Nebraskans Safe (petericketts.com)"
+    - "Campaign website: Defending Our Values (petericketts.com)"
+    - "Campaign website: Delivering Proven Nebraska Solutions (petericketts.com)"
   last_updated: "2026-09-02"
   callout: "Pete Ricketts is the Republican incumbent U.S. Senator from Nebraska, having served two terms as governor (2015-2023) before his 2023 Senate appointment and 2024 special-election win. His platform emphasizes tax cuts, immigration enforcement, deregulation, and support for law enforcement and the military, closely aligned with the Trump administration's agenda. He faces independent challenger Dan Osborn in the November 2026 general election."
   links:
